@@ -1,0 +1,1514 @@
+[
+ {
+  "name": "tile_green",
+  "prompt": "seamless soft matte clay texture, mint green color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_green.png"
+ },
+ {
+  "name": "tile_coral",
+  "prompt": "seamless soft matte clay texture, coral red color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_coral.png"
+ },
+ {
+  "name": "tile_lemon",
+  "prompt": "seamless soft matte clay texture, warm lemon yellow color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_lemon.png"
+ },
+ {
+  "name": "tile_sky",
+  "prompt": "seamless soft matte clay texture, soft teal blue color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_sky.png"
+ },
+ {
+  "name": "tile_lavender",
+  "prompt": "seamless soft matte clay texture, lavender purple color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_lavender.png"
+ },
+ {
+  "name": "tile_peach",
+  "prompt": "seamless soft matte clay texture, peach orange color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_peach.png"
+ },
+ {
+  "name": "tile_gray",
+  "prompt": "seamless soft matte clay texture, neutral gray color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_gray.png"
+ },
+ {
+  "name": "tile_cream",
+  "prompt": "seamless soft matte clay texture, cream white color, subtle hand-smudged squishy clay surface, uniform flat lighting, no text, no watermark, no letters",
+  "w": 256,
+  "h": 256,
+  "seed": 7,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\tile_cream.png"
+ },
+ {
+  "name": "icon__blueNoiseVL",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5548,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__blueNoiseVL.png"
+ },
+ {
+  "name": "ware__chair",
+  "prompt": "kawaii squishy clay chair, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 704,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__chair.png"
+ },
+ {
+  "name": "ware__backpack",
+  "prompt": "kawaii squishy clay backpack, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 396,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__backpack.png"
+ },
+ {
+  "name": "ware__bag",
+  "prompt": "kawaii squishy clay handbag, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 2452,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__bag.png"
+ },
+ {
+  "name": "ware__book",
+  "prompt": "kawaii squishy clay book, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 676,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__book.png"
+ },
+ {
+  "name": "ware__clock",
+  "prompt": "kawaii squishy clay alarm clock, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8474,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__clock.png"
+ },
+ {
+  "name": "ware__note",
+  "prompt": "kawaii squishy clay sticky note, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5003,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__note.png"
+ },
+ {
+  "name": "ware__frog",
+  "prompt": "kawaii squishy clay frog toy, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8340,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__frog.png"
+ },
+ {
+  "name": "ware__fox",
+  "prompt": "kawaii squishy clay fox toy, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8176,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__fox.png"
+ },
+ {
+  "name": "ware__dog",
+  "prompt": "kawaii squishy clay puppy toy, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 126,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__dog.png"
+ },
+ {
+  "name": "ware__ball",
+  "prompt": "kawaii squishy clay ball toy, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5859,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__ball.png"
+ },
+ {
+  "name": "ware__football",
+  "prompt": "kawaii squishy clay football, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 4542,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__football.png"
+ },
+ {
+  "name": "ware__volleyball",
+  "prompt": "kawaii squishy clay volleyball, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6688,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__volleyball.png"
+ },
+ {
+  "name": "ware__can",
+  "prompt": "kawaii squishy clay soda can, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3692,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__can.png"
+ },
+ {
+  "name": "ware__grape",
+  "prompt": "kawaii squishy clay grapes, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5138,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__grape.png"
+ },
+ {
+  "name": "ware__apple",
+  "prompt": "kawaii squishy clay apple, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 821,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__apple.png"
+ },
+ {
+  "name": "ware__lemon",
+  "prompt": "kawaii squishy clay lemon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 1613,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__lemon.png"
+ },
+ {
+  "name": "ware__pencil",
+  "prompt": "kawaii squishy clay pencil, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5906,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__pencil.png"
+ },
+ {
+  "name": "ware__basket",
+  "prompt": "kawaii squishy clay basket, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6432,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__basket.png"
+ },
+ {
+  "name": "ware__icecream",
+  "prompt": "kawaii squishy clay ice cream cone, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 944,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__icecream.png"
+ },
+ {
+  "name": "ware__fork",
+  "prompt": "kawaii squishy clay fork, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3555,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__fork.png"
+ },
+ {
+  "name": "ware__hen",
+  "prompt": "kawaii squishy clay hen toy, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6194,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__hen.png"
+ },
+ {
+  "name": "ware__robot",
+  "prompt": "kawaii squishy clay robot toy, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 1073,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\ware__robot.png"
+ },
+ {
+  "name": "stamp__1__1",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5902,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__1.png"
+ },
+ {
+  "name": "stamp__1__2",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2082,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__2.png"
+ },
+ {
+  "name": "stamp__1__3",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4240,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__3.png"
+ },
+ {
+  "name": "stamp__1__4",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4428,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__4.png"
+ },
+ {
+  "name": "stamp__1__5",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6593,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__5.png"
+ },
+ {
+  "name": "stamp__1__6",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 3169,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__6.png"
+ },
+ {
+  "name": "stamp__1__7",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 1463,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__7.png"
+ },
+ {
+  "name": "stamp__1__8",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay cupcake in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7899,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__8.png"
+ },
+ {
+  "name": "stamp__1__StampTheme6_160",
+  "prompt": "collectible stamp artwork, clay candy land world, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2642,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__1__StampTheme6_160.png"
+ },
+ {
+  "name": "stamp__2__1",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 3366,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__1.png"
+ },
+ {
+  "name": "stamp__2__2",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4129,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__2.png"
+ },
+ {
+  "name": "stamp__2__3",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 9761,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__3.png"
+ },
+ {
+  "name": "stamp__2__4",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 107,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__4.png"
+ },
+ {
+  "name": "stamp__2__5",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6922,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__5.png"
+ },
+ {
+  "name": "stamp__2__6",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 578,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__6.png"
+ },
+ {
+  "name": "stamp__2__7",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2025,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__7.png"
+ },
+ {
+  "name": "stamp__2__8",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay cupcake in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7362,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__8.png"
+ },
+ {
+  "name": "stamp__2__StampTheme2_160",
+  "prompt": "collectible stamp artwork, clay ocean world with fish and waves, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2579,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__2__StampTheme2_160.png"
+ },
+ {
+  "name": "stamp__3__1",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6196,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__1.png"
+ },
+ {
+  "name": "stamp__3__2",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4946,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__2.png"
+ },
+ {
+  "name": "stamp__3__3",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 8704,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__3.png"
+ },
+ {
+  "name": "stamp__3__4",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2153,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__4.png"
+ },
+ {
+  "name": "stamp__3__5",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 510,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__5.png"
+ },
+ {
+  "name": "stamp__3__6",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 3054,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__6.png"
+ },
+ {
+  "name": "stamp__3__7",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5312,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__7.png"
+ },
+ {
+  "name": "stamp__3__8",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay cupcake in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6680,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__8.png"
+ },
+ {
+  "name": "stamp__3__StampTheme5_160",
+  "prompt": "collectible stamp artwork, clay forest with cute woodland animals, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 9060,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__3__StampTheme5_160.png"
+ },
+ {
+  "name": "stamp__4__1",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5792,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__1.png"
+ },
+ {
+  "name": "stamp__4__2",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4962,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__2.png"
+ },
+ {
+  "name": "stamp__4__3",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 8467,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__3.png"
+ },
+ {
+  "name": "stamp__4__4",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4339,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__4.png"
+ },
+ {
+  "name": "stamp__4__5",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 1796,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__5.png"
+ },
+ {
+  "name": "stamp__4__6",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7997,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__6.png"
+ },
+ {
+  "name": "stamp__4__7",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6911,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__7.png"
+ },
+ {
+  "name": "stamp__4__8",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay cupcake in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4680,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__8.png"
+ },
+ {
+  "name": "stamp__4__StampTheme4_160",
+  "prompt": "collectible stamp artwork, clay sky with clouds and balloons, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2093,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__4__StampTheme4_160.png"
+ },
+ {
+  "name": "stamp__5__1",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4692,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__1.png"
+ },
+ {
+  "name": "stamp__5__2",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 9420,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__2.png"
+ },
+ {
+  "name": "stamp__5__3",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7578,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__3.png"
+ },
+ {
+  "name": "stamp__5__4",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5857,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__4.png"
+ },
+ {
+  "name": "stamp__5__5",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 3606,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__5.png"
+ },
+ {
+  "name": "stamp__5__6",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 3526,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__6.png"
+ },
+ {
+  "name": "stamp__5__7",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6404,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__7.png"
+ },
+ {
+  "name": "stamp__5__StampTheme8_160",
+  "prompt": "collectible stamp artwork, clay dessert bakery with cakes and donuts, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4640,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__5__StampTheme8_160.png"
+ },
+ {
+  "name": "stamp__6__1",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7290,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__1.png"
+ },
+ {
+  "name": "stamp__6__2",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 79,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__2.png"
+ },
+ {
+  "name": "stamp__6__3",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 3210,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__3.png"
+ },
+ {
+  "name": "stamp__6__4",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 895,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__4.png"
+ },
+ {
+  "name": "stamp__6__5",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 245,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__5.png"
+ },
+ {
+  "name": "stamp__6__6",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6841,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__6.png"
+ },
+ {
+  "name": "stamp__6__7",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 9004,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__7.png"
+ },
+ {
+  "name": "stamp__6__8",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay cupcake in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 8663,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__8.png"
+ },
+ {
+  "name": "stamp__6__StampTheme2_160_2",
+  "prompt": "collectible stamp artwork, clay flower garden with butterflies, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2975,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__6__StampTheme2_160_2.png"
+ },
+ {
+  "name": "stamp__7__1",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 1769,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__1.png"
+ },
+ {
+  "name": "stamp__7__2",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5585,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__2.png"
+ },
+ {
+  "name": "stamp__7__3",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6207,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__3.png"
+ },
+ {
+  "name": "stamp__7__4",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 6623,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__4.png"
+ },
+ {
+  "name": "stamp__7__5",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 8100,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__5.png"
+ },
+ {
+  "name": "stamp__7__6",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 9700,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__6.png"
+ },
+ {
+  "name": "stamp__7__7",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7493,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__7.png"
+ },
+ {
+  "name": "stamp__7__StampTheme9_160",
+  "prompt": "collectible stamp artwork, clay toy shop with teddy bears, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 2388,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__7__StampTheme9_160.png"
+ },
+ {
+  "name": "stamp__8__1",
+  "prompt": "collectible stamp artwork, clay outer space with rockets and planets, featuring a cute clay star in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7607,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__8__1.png"
+ },
+ {
+  "name": "stamp__8__2",
+  "prompt": "collectible stamp artwork, clay outer space with rockets and planets, featuring a cute clay rabbit in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5411,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__8__2.png"
+ },
+ {
+  "name": "stamp__8__3",
+  "prompt": "collectible stamp artwork, clay outer space with rockets and planets, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 7579,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__8__3.png"
+ },
+ {
+  "name": "stamp__8__4",
+  "prompt": "collectible stamp artwork, clay outer space with rockets and planets, featuring a cute clay mushroom in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 160,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__8__4.png"
+ },
+ {
+  "name": "stamp__8__5",
+  "prompt": "collectible stamp artwork, clay outer space with rockets and planets, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 1298,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__8__5.png"
+ },
+ {
+  "name": "stamp__8__6",
+  "prompt": "collectible stamp artwork, clay outer space with rockets and planets, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 4477,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__8__6.png"
+ },
+ {
+  "name": "stamp__8__StampTheme1_160",
+  "prompt": "collectible stamp artwork, clay outer space with rockets and planets, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 8617,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__8__StampTheme1_160.png"
+ },
+ {
+  "name": "stamp__900__902",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5926,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__902.png"
+ },
+ {
+  "name": "stamp__900__903",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 123,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__903.png"
+ },
+ {
+  "name": "stamp__900__904",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay cupcake in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 8727,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__904.png"
+ },
+ {
+  "name": "stamp__900__907",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay cloud in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 3224,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__907.png"
+ },
+ {
+  "name": "stamp__900__909",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay duck in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 879,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__909.png"
+ },
+ {
+  "name": "stamp__900__910",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay strawberry in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5573,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__910.png"
+ },
+ {
+  "name": "stamp__900__911",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay penguin in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 5002,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__911.png"
+ },
+ {
+  "name": "stamp__900__StampTheme7_160",
+  "prompt": "collectible stamp artwork, clay festival with lanterns and fireworks, featuring a cute clay cute scene in the center, decorative clay frame border, no text, no watermark, no letters",
+  "w": 512,
+  "h": 512,
+  "seed": 8470,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\stamp__900__StampTheme7_160.png"
+ },
+ {
+  "name": "icon__AddBtn",
+  "prompt": "kawaii clay green plus button, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 4124,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__AddBtn.png"
+ },
+ {
+  "name": "icon__AdsGoldBox",
+  "prompt": "clay gold coin in gift box, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6849,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__AdsGoldBox.png"
+ },
+ {
+  "name": "bg__Background_06",
+  "prompt": "soft clay pastel mint green background with subtle cream polka dots, fluffy, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 5,
+  "h": 731,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__Background_06.png"
+ },
+ {
+  "name": "bg__Background_09_Purple1",
+  "prompt": "soft clay pastel lavender purple background with subtle mint stars, fluffy, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 768,
+  "h": 768,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__Background_09_Purple1.png"
+ },
+ {
+  "name": "icon__Details_160",
+  "prompt": "kawaii clay info button, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 1217,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Details_160.png"
+ },
+ {
+  "name": "icon__Frame_CardFrame03_Bg_Green",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 9254,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Frame_CardFrame03_Bg_Green.png"
+ },
+ {
+  "name": "icon__GM3D_Quesgift_ani copy",
+  "prompt": "kawaii clay mystery gift box with question mark, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8328,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__GM3D_Quesgift_ani copy.png"
+ },
+ {
+  "name": "icon__Gold1",
+  "prompt": "small pile of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 2965,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Gold1.png"
+ },
+ {
+  "name": "icon__Gold2",
+  "prompt": "pile of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 4152,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Gold2.png"
+ },
+ {
+  "name": "icon__Gold3",
+  "prompt": "bigger pile of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 9711,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Gold3.png"
+ },
+ {
+  "name": "icon__Gold4",
+  "prompt": "large pile of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 2653,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Gold4.png"
+ },
+ {
+  "name": "icon__Gold5",
+  "prompt": "very large pile of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 4995,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Gold5.png"
+ },
+ {
+  "name": "icon__Gold6",
+  "prompt": "huge pile of clay gold coins with sparkles, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 7749,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Gold6.png"
+ },
+ {
+  "name": "icon__GoldIcon",
+  "prompt": "kawaii clay gold coin, shiny, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 2383,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__GoldIcon.png"
+ },
+ {
+  "name": "bg__HomeBg2",
+  "prompt": "kawaii clay toy shop interior, pastel mint green walls, cream wooden shelves full of cute clay fruits and squishy toys, fluffy cream rug, cozy warm daylight, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 576,
+  "h": 768,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__HomeBg2.png"
+ },
+ {
+  "name": "icon__Hook_160",
+  "prompt": "kawaii clay candy cane hook, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 2984,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Hook_160.png"
+ },
+ {
+  "name": "icon__Amazing",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6173,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Amazing.png"
+ },
+ {
+  "name": "icon__Cool",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6173,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Cool.png"
+ },
+ {
+  "name": "icon__Great",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 9915,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Great.png"
+ },
+ {
+  "name": "icon__Pretty",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3626,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pretty.png"
+ },
+ {
+  "name": "icon__Wow",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5785,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Wow.png"
+ },
+ {
+  "name": "icon__prop0",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 1670,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__prop0.png"
+ },
+ {
+  "name": "icon__prop10",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6360,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__prop10.png"
+ },
+ {
+  "name": "icon__prop11",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5282,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__prop11.png"
+ },
+ {
+  "name": "icon__prop13",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3178,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__prop13.png"
+ },
+ {
+  "name": "icon__prop2",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 7951,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__prop2.png"
+ },
+ {
+  "name": "icon__Icon_Chest",
+  "prompt": "kawaii clay treasure chest with gold, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6900,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Chest.png"
+ },
+ {
+  "name": "icon__Icon_Compass",
+  "prompt": "kawaii clay compass, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8439,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Compass.png"
+ },
+ {
+  "name": "icon__Icon_Gift",
+  "prompt": "kawaii clay gift box with ribbon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6462,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Gift.png"
+ },
+ {
+  "name": "icon__Icon_Gold",
+  "prompt": "kawaii clay gold coin, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 2495,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Gold.png"
+ },
+ {
+  "name": "icon__Icon_Golds",
+  "prompt": "stack of kawaii clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 9511,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Golds.png"
+ },
+ {
+  "name": "icon__Icon_Heart",
+  "prompt": "kawaii squishy clay heart, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6839,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Heart.png"
+ },
+ {
+  "name": "icon__Icon_ImageIcon_Lock01_l",
+  "prompt": "kawaii clay padlock, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 2997,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_ImageIcon_Lock01_l.png"
+ },
+ {
+  "name": "icon__Icon_Map",
+  "prompt": "kawaii clay treasure map, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5063,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Map.png"
+ },
+ {
+  "name": "icon__Icon_PictoIcon_Close01",
+  "prompt": "kawaii clay round close button with X, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 7870,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_PictoIcon_Close01.png"
+ },
+ {
+  "name": "icon__Icon_PictoIcon_Timer",
+  "prompt": "kawaii clay stopwatch, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8096,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_PictoIcon_Timer.png"
+ },
+ {
+  "name": "icon__Icon_ShopIcon_Gold0",
+  "prompt": "small pile of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 4182,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_ShopIcon_Gold0.png"
+ },
+ {
+  "name": "icon__Icon_Star",
+  "prompt": "kawaii squishy clay star, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8928,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Icon_Star.png"
+ },
+ {
+  "name": "bg__LevelLoadingBg1",
+  "prompt": "kawaii clay pastel sky background, mint and cream gradient, fluffy clay clouds, tiny stars, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 768,
+  "h": 768,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__LevelLoadingBg1.png"
+ },
+ {
+  "name": "icon__LifeIocn",
+  "prompt": "kawaii squishy clay heart, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6573,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__LifeIocn.png"
+ },
+ {
+  "name": "icon__LifeLongIcon",
+  "prompt": "kawaii clay heart with infinity shine, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3079,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__LifeLongIcon.png"
+ },
+ {
+  "name": "bg__LoadingBG",
+  "prompt": "vertical kawaii clay toy street, pastel lavender sky, mint green clay houses with cream roofs, fluffy clouds, candy trees, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 432,
+  "h": 768,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__LoadingBG.png"
+ },
+ {
+  "name": "bg__LoadingLeft",
+  "prompt": "vertical kawaii clay toy street left side, pastel lavender sky, mint clay house wall, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 288,
+  "h": 768,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__LoadingLeft.png"
+ },
+ {
+  "name": "bg__LoadingRight",
+  "prompt": "vertical kawaii clay toy street right side, pastel lavender sky, cream clay house wall, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 288,
+  "h": 768,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__LoadingRight.png"
+ },
+ {
+  "name": "icon__Medal1",
+  "prompt": "clay gold medal with number 1, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5470,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Medal1.png"
+ },
+ {
+  "name": "icon__Medal2",
+  "prompt": "clay silver medal with number 2, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 1787,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Medal2.png"
+ },
+ {
+  "name": "icon__Medal3",
+  "prompt": "clay bronze medal with number 3, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5494,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Medal3.png"
+ },
+ {
+  "name": "icon__MusicIcon",
+  "prompt": "kawaii clay music note, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8373,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__MusicIcon.png"
+ },
+ {
+  "name": "icon__MusicIconClose",
+  "prompt": "kawaii clay music note with slash, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8996,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__MusicIconClose.png"
+ },
+ {
+  "name": "bg__NameBox",
+  "prompt": "soft clay cream name plate background, rounded, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 768,
+  "h": 59,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__NameBox.png"
+ },
+ {
+  "name": "icon__Pictoicon_Control_Pause",
+  "prompt": "kawaii clay pause icon two bars, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8382,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Control_Pause.png"
+ },
+ {
+  "name": "icon__Pictoicon_Home_1",
+  "prompt": "kawaii clay house icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8270,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Home_1.png"
+ },
+ {
+  "name": "icon__Pictoicon_Map_1",
+  "prompt": "kawaii clay folded map icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6305,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Map_1.png"
+ },
+ {
+  "name": "icon__Pictoicon_Paper_0",
+  "prompt": "kawaii clay paper checklist icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 8370,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Paper_0.png"
+ },
+ {
+  "name": "icon__Pictoicon_Ranking",
+  "prompt": "kawaii clay trophy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 4469,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Ranking.png"
+ },
+ {
+  "name": "icon__Pictoicon_Setting",
+  "prompt": "kawaii clay gear icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 1830,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Setting.png"
+ },
+ {
+  "name": "icon__Pictoicon_Shop_0",
+  "prompt": "kawaii clay shopping basket icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3941,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Shop_0.png"
+ },
+ {
+  "name": "icon__Pictoicon_Tap",
+  "prompt": "kawaii clay pointing hand icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 531,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Pictoicon_Tap.png"
+ },
+ {
+  "name": "icon__RecoveryIconBox",
+  "prompt": "clay heart with plus in box, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 950,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__RecoveryIconBox.png"
+ },
+ {
+  "name": "bg__ShopBattlePassBounsBank",
+  "prompt": "dark teal clay rounded panel with cream dots, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 768,
+  "h": 428,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__ShopBattlePassBounsBank.png"
+ },
+ {
+  "name": "icon__ShopGiftImg2",
+  "prompt": "kawaii clay big gift box with bow, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 491,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__ShopGiftImg2.png"
+ },
+ {
+  "name": "icon__ShopGold3",
+  "prompt": "bag of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 9945,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__ShopGold3.png"
+ },
+ {
+  "name": "icon__ShopGold4",
+  "prompt": "chest of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3004,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__ShopGold4.png"
+ },
+ {
+  "name": "icon__ShopGold5",
+  "prompt": "big sack of clay gold coins, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6830,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__ShopGold5.png"
+ },
+ {
+  "name": "icon__ShopPropsBox",
+  "prompt": "kawaii clay toy box with props, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5510,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__ShopPropsBox.png"
+ },
+ {
+  "name": "icon__Slider10_Icon",
+  "prompt": "kawaii squishy clay star, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 6234,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Slider10_Icon.png"
+ },
+ {
+  "name": "icon__SoundIcon",
+  "prompt": "kawaii clay speaker, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5275,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__SoundIcon.png"
+ },
+ {
+  "name": "icon__SoundIconClose",
+  "prompt": "kawaii clay speaker with slash, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 7396,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__SoundIconClose.png"
+ },
+ {
+  "name": "bg__StampLoadingBg_160",
+  "prompt": "soft clay cream background with mint dots, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 768,
+  "h": 445,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__StampLoadingBg_160.png"
+ },
+ {
+  "name": "icon__Star",
+  "prompt": "kawaii squishy clay star, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 5968,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Star.png"
+ },
+ {
+  "name": "icon__StatusBarBtn_Add_Green",
+  "prompt": "kawaii clay green plus button, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 687,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__StatusBarBtn_Add_Green.png"
+ },
+ {
+  "name": "icon__TabHomeIcon",
+  "prompt": "kawaii clay house icon on rounded tile, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 7304,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__TabHomeIcon.png"
+ },
+ {
+  "name": "icon__Toggle_Check_Green",
+  "prompt": "kawaii clay green check mark, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 4666,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Toggle_Check_Green.png"
+ },
+ {
+  "name": "icon__Vibration",
+  "prompt": "kawaii clay phone vibrating, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 1190,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__Vibration.png"
+ },
+ {
+  "name": "icon__VibrationClose",
+  "prompt": "kawaii clay phone with slash, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 9307,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__VibrationClose.png"
+ },
+ {
+  "name": "bg__WiningStreakBanner",
+  "prompt": "kawaii clay victory banner ribbon, mint and lavender, confetti, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 768,
+  "h": 446,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__WiningStreakBanner.png"
+ },
+ {
+  "name": "bg__frozen",
+  "prompt": "icy mint blue clay frost overlay, soft, translucent feel, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 432,
+  "h": 768,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__frozen.png"
+ },
+ {
+  "name": "bg__levelBarBg",
+  "prompt": "soft clay cream bar background with mint border, 3d clay render, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 768,
+  "h": 496,
+  "seed": 11,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\bg__levelBarBg.png"
+ },
+ {
+  "name": "icon__recovery-icon",
+  "prompt": "kawaii clay heart with plus, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3785,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__recovery-icon.png"
+ },
+ {
+  "name": "icon__red-tips",
+  "prompt": "small red clay exclamation dot, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 9858,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__red-tips.png"
+ },
+ {
+  "name": "icon__vfx_tex_point_04",
+  "prompt": "kawaii squishy clay toy icon, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3245,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__vfx_tex_point_04.png"
+ },
+ {
+  "name": "icon__vfx_tex_star_01",
+  "prompt": "small clay star, kawaii squishy clay toy style, soft matte clay texture, rounded chubby shape, mint green cream lavender pastel colors, cute, 3d clay render, no text, no watermark",
+  "w": 512,
+  "h": 512,
+  "seed": 3619,
+  "out": "D:/unitystudy/project/huoguixiaochu/.workbuddy\\gen\\icon__vfx_tex_star_01.png"
+ }
+]

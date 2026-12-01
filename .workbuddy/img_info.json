@@ -1,0 +1,1052 @@
+{
+ "Textures\\AddBtn.png": {
+  "size": [
+   26,
+   29
+  ],
+  "has_alpha": true
+ },
+ "Textures\\AdsGoldBox.png": {
+  "size": [
+   512,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Background_06.png": {
+  "size": [
+   4,
+   585
+  ],
+  "has_alpha": false
+ },
+ "Textures\\Background_09_Purple1.png": {
+  "size": [
+   4,
+   4
+  ],
+  "has_alpha": false
+ },
+ "Textures\\BlueBox.png": {
+  "size": [
+   600,
+   600
+  ],
+  "has_alpha": true
+ },
+ "Textures\\BlueCenter.png": {
+  "size": [
+   150,
+   150
+  ],
+  "has_alpha": true
+ },
+ "Textures\\BluePoint.png": {
+  "size": [
+   90,
+   98
+  ],
+  "has_alpha": true
+ },
+ "Textures\\BlueReceived.png": {
+  "size": [
+   244,
+   185
+  ],
+  "has_alpha": true
+ },
+ "Textures\\BlueWheel.png": {
+  "size": [
+   510,
+   510
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Btn_MainButton_Gray.Png": {
+  "size": [
+   55,
+   145
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Btn_MainButton_Green.Png": {
+  "size": [
+   55,
+   145
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Btn_MainButton_Red.Png": {
+  "size": [
+   55,
+   145
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Btn_MainButton_Yellow.Png": {
+  "size": [
+   55,
+   145
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ComboBox+1_5_2.png": {
+  "size": [
+   140,
+   103
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ComboLoading+1_5_2.png": {
+  "size": [
+   90,
+   90
+  ],
+  "has_alpha": true
+ },
+ "Textures\\CubeOfTreasureBarBg.png": {
+  "size": [
+   512,
+   34
+  ],
+  "has_alpha": true
+ },
+ "Textures\\CubeOfTreasureBarMain.png": {
+  "size": [
+   512,
+   23
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Default-Particle_0.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Details_160.png": {
+  "size": [
+   50,
+   54
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_BasicFrame_Square10.png": {
+  "size": [
+   87,
+   88
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_CardFrame03_Bg_Blue.png": {
+  "size": [
+   45,
+   144
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_CardFrame03_Bg_Dim.png": {
+  "size": [
+   45,
+   144
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_CardFrame03_Bg_Green.png": {
+  "size": [
+   45,
+   144
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_CardFrame03_Bg_Orange.png": {
+  "size": [
+   45,
+   144
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_CardFrame03_Bg_Purple.png": {
+  "size": [
+   45,
+   144
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_CardFrame04_Bg_n.png": {
+  "size": [
+   69,
+   210
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_ItemFrame01_Color_Yellow.png": {
+  "size": [
+   177,
+   188
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_ItemFrame03_Purple.png": {
+  "size": [
+   60,
+   119
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_ItemFrame05_n.png": {
+  "size": [
+   152,
+   152
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_ItemFrame06_Yellow.png": {
+  "size": [
+   122,
+   142
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_ListFrame07_s.png": {
+  "size": [
+   40,
+   49
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_ListFrame12_Yellow.png": {
+  "size": [
+   61,
+   164
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_ListFrame13_d.png": {
+  "size": [
+   52,
+   52
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Frame_StageFrame_n_Yellow.png": {
+  "size": [
+   213,
+   245
+  ],
+  "has_alpha": true
+ },
+ "Textures\\GM3D_Quesgift_ani copy.png": {
+  "size": [
+   1024,
+   512
+  ],
+  "has_alpha": true
+ },
+ "Textures\\GameADSIcon.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Gold1.png": {
+  "size": [
+   200,
+   174
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Gold2.png": {
+  "size": [
+   200,
+   174
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Gold3.png": {
+  "size": [
+   200,
+   174
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Gold4.png": {
+  "size": [
+   200,
+   174
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Gold5.png": {
+  "size": [
+   200,
+   174
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Gold6.png": {
+  "size": [
+   200,
+   174
+  ],
+  "has_alpha": true
+ },
+ "Textures\\GoldIcon.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\GreenBtn.png": {
+  "size": [
+   52,
+   96
+  ],
+  "has_alpha": true
+ },
+ "Textures\\GreenBtn2.png": {
+  "size": [
+   52,
+   74
+  ],
+  "has_alpha": true
+ },
+ "Textures\\GreenProgressBar.png": {
+  "size": [
+   464,
+   34
+  ],
+  "has_alpha": true
+ },
+ "Textures\\HardGameIcon.png": {
+  "size": [
+   29,
+   27
+  ],
+  "has_alpha": true
+ },
+ "Textures\\HomeBg2.png": {
+  "size": [
+   1152,
+   1536
+  ],
+  "has_alpha": false
+ },
+ "Textures\\Hook_160.png": {
+  "size": [
+   60,
+   60
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\comboword\\Amazing.png": {
+  "size": [
+   224,
+   76
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\comboword\\Cool.png": {
+  "size": [
+   224,
+   76
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\comboword\\Great.png": {
+  "size": [
+   224,
+   76
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\comboword\\Pretty.png": {
+  "size": [
+   224,
+   76
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\comboword\\Wow.png": {
+  "size": [
+   224,
+   76
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\icon\\prop0.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\icon\\prop10.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\icon\\prop11.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\icon\\prop13.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\icon\\prop2.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon\\icon\\prop20.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Chest.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Compass.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Gift.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Gold.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Golds.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Heart.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_ImageIcon_Lock01_l.png": {
+  "size": [
+   104,
+   156
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Map.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_PictoIcon_Close01.png": {
+  "size": [
+   49,
+   53
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_PictoIcon_Timer.png": {
+  "size": [
+   61,
+   70
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_ShopIcon_Gold0.png": {
+  "size": [
+   206,
+   153
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Icon_Star.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Label_TitleFlag01_Orange.png": {
+  "size": [
+   820,
+   231
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Label_TitleFlag01_Red.png": {
+  "size": [
+   820,
+   231
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Label_TitleRibbon_Green.png": {
+  "size": [
+   257,
+   141
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Label_TitleRibbon_Yellow.png": {
+  "size": [
+   257,
+   141
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LeaderboardNameBox.png": {
+  "size": [
+   70,
+   42
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LeaderboardTitleBox.png": {
+  "size": [
+   57,
+   71
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LeaderboardTitleBoxChoose.png": {
+  "size": [
+   72,
+   72
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LevelLoading1.png": {
+  "size": [
+   110,
+   16
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LevelLoadingBg1.png": {
+  "size": [
+   20,
+   20
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LifeIocn.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LifeLongIcon.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\LoadingBG.png": {
+  "size": [
+   1242,
+   2208
+  ],
+  "has_alpha": false
+ },
+ "Textures\\LoadingLeft.png": {
+  "size": [
+   384,
+   1024
+  ],
+  "has_alpha": false
+ },
+ "Textures\\LoadingRight.png": {
+  "size": [
+   384,
+   1024
+  ],
+  "has_alpha": false
+ },
+ "Textures\\Medal1.png": {
+  "size": [
+   90,
+   90
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Medal2.png": {
+  "size": [
+   90,
+   90
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Medal3.png": {
+  "size": [
+   90,
+   90
+  ],
+  "has_alpha": true
+ },
+ "Textures\\MusicIcon.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\MusicIconClose.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\NameBox.png": {
+  "size": [
+   466,
+   36
+  ],
+  "has_alpha": true
+ },
+ "Textures\\PackTitle.png": {
+  "size": [
+   512,
+   256
+  ],
+  "has_alpha": true
+ },
+ "Textures\\PackUI.png": {
+  "size": [
+   1024,
+   1024
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Control_Pause.Png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Home_1.Png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Map_1.Png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Paper_0.Png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Ranking.Png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Setting.Png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Shop_0.Png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Pictoicon_Tap.Png": {
+  "size": [
+   256,
+   256
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Play_Roulette_wheel.png": {
+  "size": [
+   970,
+   970
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Point6.png": {
+  "size": [
+   256,
+   256
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Popup_Frame03.png": {
+  "size": [
+   49,
+   492
+  ],
+  "has_alpha": true
+ },
+ "Textures\\RecoveryIconBox.png": {
+  "size": [
+   238,
+   52
+  ],
+  "has_alpha": true
+ },
+ "Textures\\RedButton.png": {
+  "size": [
+   52,
+   96
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ShopBattlePassBounsBank.png": {
+  "size": [
+   362,
+   202
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ShopGiftImg2.png": {
+  "size": [
+   440,
+   280
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ShopGold3.png": {
+  "size": [
+   440,
+   280
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ShopGold4.png": {
+  "size": [
+   440,
+   280
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ShopGold5.png": {
+  "size": [
+   440,
+   280
+  ],
+  "has_alpha": true
+ },
+ "Textures\\ShopPropsBox.png": {
+  "size": [
+   64,
+   45
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Slider.png": {
+  "size": [
+   50,
+   61
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Slider09_Frame.png": {
+  "size": [
+   24,
+   24
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Slider10_Icon.png": {
+  "size": [
+   56,
+   61
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Slider11_Fill_Yellow.png": {
+  "size": [
+   220,
+   14
+  ],
+  "has_alpha": true
+ },
+ "Textures\\SoundIcon.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\SoundIconClose.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StampLoadingBg_160.png": {
+  "size": [
+   62,
+   36
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StampLoading_160.png": {
+  "size": [
+   184,
+   28
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StampLockBox1_160.png": {
+  "size": [
+   380,
+   202
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StampLockBox_160.png": {
+  "size": [
+   210,
+   210
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StampRewardsLing_160.png": {
+  "size": [
+   202,
+   28
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StampStarBox_160.png": {
+  "size": [
+   36,
+   36
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StampStar_160.png": {
+  "size": [
+   68,
+   68
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Star.png": {
+  "size": [
+   200,
+   200
+  ],
+  "has_alpha": true
+ },
+ "Textures\\StatusBarBtn_Add_Green.png": {
+  "size": [
+   49,
+   53
+  ],
+  "has_alpha": true
+ },
+ "Textures\\TabBox.png": {
+  "size": [
+   12,
+   110
+  ],
+  "has_alpha": true
+ },
+ "Textures\\TabBoxChoose.png": {
+  "size": [
+   33,
+   31
+  ],
+  "has_alpha": true
+ },
+ "Textures\\TabHomeIcon.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\TabLine.png": {
+  "size": [
+   2,
+   11
+  ],
+  "has_alpha": false
+ },
+ "Textures\\Toggle_Check_Green.png": {
+  "size": [
+   102,
+   114
+  ],
+  "has_alpha": true
+ },
+ "Textures\\VerticalBar.png": {
+  "size": [
+   2,
+   1280
+  ],
+  "has_alpha": true
+ },
+ "Textures\\Vibration.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\VibrationClose.png": {
+  "size": [
+   64,
+   64
+  ],
+  "has_alpha": true
+ },
+ "Textures\\VictoryTitle.png": {
+  "size": [
+   128,
+   118
+  ],
+  "has_alpha": true
+ },
+ "Textures\\WiningStreakBanner.png": {
+  "size": [
+   420,
+   244
+  ],
+  "has_alpha": true
+ },
+ "Textures\\frozen.png": {
+  "size": [
+   720,
+   1280
+  ],
+  "has_alpha": true
+ },
+ "Textures\\levelBarBg.png": {
+  "size": [
+   48,
+   31
+  ],
+  "has_alpha": true
+ },
+ "Textures\\light.png": {
+  "size": [
+   296,
+   245
+  ],
+  "has_alpha": true
+ },
+ "Textures\\lineL.png": {
+  "size": [
+   480,
+   52
+  ],
+  "has_alpha": false
+ },
+ "Textures\\logo.png": {
+  "size": [
+   512,
+   292
+  ],
+  "has_alpha": true
+ },
+ "Textures\\recovery-icon.png": {
+  "size": [
+   50,
+   50
+  ],
+  "has_alpha": true
+ },
+ "Textures\\red-tips.png": {
+  "size": [
+   26,
+   29
+  ],
+  "has_alpha": true
+ },
+ "Textures\\vfx_tex_lihua_01.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\vfx_tex_point_04.png": {
+  "size": [
+   128,
+   128
+  ],
+  "has_alpha": true
+ },
+ "Textures\\vfx_tex_point_05.png": {
+  "size": [
+   512,
+   512
+  ],
+  "has_alpha": true
+ },
+ "Textures\\vfx_tex_point_07.png": {
+  "size": [
+   512,
+   512
+  ],
+  "has_alpha": true
+ },
+ "Textures\\vfx_tex_star_01.png": {
+  "size": [
+   512,
+   512
+  ],
+  "has_alpha": true
+ }
+}

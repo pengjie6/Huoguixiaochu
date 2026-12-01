@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  保留 DOTween 的 Modules 工具类。
+
+  DG.Tweening.DOTweenModuleUtils.Init 只被 DOTween.dll 通过反射调用（MethodBase.Invoke），
+  静态分析看不到引用点，IL2CPP 会裁掉方法体，运行时报
+  "null function or function signature mismatch"。
+  这里显式保留，避免后续版本再次被裁。
+-->
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="DG.Tweening.DOTweenModuleUtils" preserve="all" />
+    <type fullname="DG.Tweening.DOTweenModuleUtils/Physics" preserve="all" />
+  </assembly>
+  <assembly fullname="Assembly-CSharp-firstpass">
+    <type fullname="DG.Tweening.DOTweenModuleUtils" preserve="all" />
+    <type fullname="DG.Tweening.DOTweenModuleUtils/Physics" preserve="all" />
+  </assembly>
+</linker>
