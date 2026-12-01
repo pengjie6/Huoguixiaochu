@@ -51,3 +51,10 @@ desktop.ini
 .workbuddy/memory/
 .workbuddy/*.png
 .workbuddy/*.jpg
+
+# 换皮过程中的原图备份（无需入库）
+.workbuddy/backup_adsdk/
+.workbuddy/preview5/
+.workbuddy/preview_flower/
+.workbuddy/backup_wares/
+.workbuddy/wares_probe.json

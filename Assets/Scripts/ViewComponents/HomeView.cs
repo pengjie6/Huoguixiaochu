@@ -35,7 +35,7 @@ public class HomeView : BaseView
         {
             addHeart.SetActive(false);
             heartFullTxt.gameObject.SetActive(true);
-            heartFullTxt.text = "已满";
+            heartFullTxt.text = "花香满溢";
         }
         else
         {

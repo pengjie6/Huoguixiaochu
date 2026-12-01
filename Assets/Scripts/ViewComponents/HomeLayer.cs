@@ -65,7 +65,7 @@ public class HomeLayer : SliderNode
         {
             // 星星不够时以前是完全静默的，玩家会以为按钮坏了，这里给一句提示。
             int need = GameManager.Instance.gamePlaySetting.openChestNumber - GameManager.Instance.currentStar;
-            ToastUtil.Show("还差 " + need + " 颗星星才能打开宝箱", openChestProgressTxt);
+            ToastUtil.Show("还差 " + need + " 朵花露才能打开花篮", openChestProgressTxt);
         }
     }
 
@@ -93,6 +93,6 @@ public class HomeLayer : SliderNode
             return;
         }
 
-        ToastUtil.Show("还需赢 " + (max - current) + " 局才能开启转盘", luckySpinProgressTxt);
+        ToastUtil.Show("还需赢 " + (max - current) + " 局才能开启花语转盘", luckySpinProgressTxt);
     }
 }

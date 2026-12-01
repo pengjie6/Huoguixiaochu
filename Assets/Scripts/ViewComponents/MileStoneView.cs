@@ -36,7 +36,7 @@ public class MileStoneView : MonoBehaviour
     public void ShowView(MileStoneItem item)
     {
         currentItem = item;
-        levelUnlockTxt.text = "捏捏关 " + item.levelUnlock.ToString();
+        levelUnlockTxt.text = "花境 " + item.levelUnlock.ToString();
         titleTxt.text = item.name;
         progressBar.fillAmount = (float)GameManager.Instance.currentLevel / (float)item.levelUnlock;
 

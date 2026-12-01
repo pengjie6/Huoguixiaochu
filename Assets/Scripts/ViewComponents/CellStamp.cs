@@ -52,7 +52,7 @@ public class CellStamp : MonoBehaviour
             stampIcon.color = lockColor;
             stampNameTxt.color = lockColor;
             unlockTxt.gameObject.SetActive(true);
-            unlockTxt.text = "捏捏关 " + stampData.levelUnlock.ToString();
+            unlockTxt.text = "花境 " + stampData.levelUnlock.ToString();
             progressRoot.SetActive(false);
             finishObj.SetActive(false);
         }

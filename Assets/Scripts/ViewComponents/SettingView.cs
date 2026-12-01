@@ -24,8 +24,8 @@ public class SettingView : BaseView
 
     public string contactUrl;
 
-    [Header("看广告领金币")]
-    [Tooltip("看完激励视频发放的金币数量")]
+    [Header("看广告领花币")]
+    [Tooltip("看完激励视频发放的花币数量")]
     public int watchAdsCoinAmount = 100;
 
     public override void InitView()
