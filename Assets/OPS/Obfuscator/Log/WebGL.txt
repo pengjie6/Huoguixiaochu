@@ -30721,6 +30721,7 @@
 [Debug][OPS.OBF][Setup] Found dependency directories (38):
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\MonoBleedingEdge\lib\mono\unityjit-win32
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\Managed\UnityEngine
+  - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\PlaybackEngines\WebGLSupport\Managed
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\MonoBleedingEdge\lib\mono\unityjit-win32\Facades
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\Managed
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\PlaybackEngines\WebGLSupport
@@ -30747,7 +30748,6 @@
   - D:\unitystudy\project\huoguixiaochu\Assets\OPS\Plugins\Json
   - D:\unitystudy\project\huoguixiaochu\Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime
   - D:\unitystudy\project\huoguixiaochu\Library\PackageCache\com.unity.visualscripting@1.9.4\Editor\VisualScripting.Core\EditorAssetResources
-  - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\PlaybackEngines\WebGLSupport\Managed
   - Assets\Plugins\ByteGame\com.bytedance.starksdk
   - Assets\Plugins\Demigiant\DOTween
   - Assets\OPS\Plugins\Json

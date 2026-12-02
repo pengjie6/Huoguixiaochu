@@ -1,0 +1,754 @@
+[
+ {
+  "id": 10001,
+  "name": "Model",
+  "local": [
+   2.5,
+   2.5,
+   2.5
+  ],
+  "world": [
+   2.5,
+   2.5,
+   2.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10002,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10003,
+  "name": "Model",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10010,
+  "name": "Model",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10011,
+  "name": "Model",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10012,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10017,
+  "name": "Model",
+  "local": [
+   1.7,
+   1.7,
+   1.7
+  ],
+  "world": [
+   1.7,
+   1.7,
+   1.7
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10018,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10019,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10021,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10022,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10023,
+  "name": "Model",
+  "local": [
+   1.75,
+   1.75,
+   1.75
+  ],
+  "world": [
+   1.75,
+   1.75,
+   1.75
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10024,
+  "name": "Model",
+  "local": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "world": [
+   10.0,
+   10.0,
+   10.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10025,
+  "name": "Model",
+  "local": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "world": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10027,
+  "name": "Model",
+  "local": [
+   13.5,
+   13.5,
+   13.5
+  ],
+  "world": [
+   13.5,
+   13.5,
+   13.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10028,
+  "name": "Model",
+  "local": [
+   13.5,
+   13.5,
+   13.5
+  ],
+  "world": [
+   13.5,
+   13.5,
+   13.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10029,
+  "name": "can",
+  "local": [
+   2.5,
+   2.5,
+   2.5
+  ],
+  "world": [
+   2.5,
+   2.5,
+   2.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10030,
+  "name": "Model",
+  "local": [
+   9.0,
+   9.0,
+   9.0
+  ],
+  "world": [
+   9.0,
+   9.0,
+   9.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10031,
+  "name": "Model",
+  "local": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "world": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10032,
+  "name": "Model",
+  "local": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "world": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10046,
+  "name": "10046",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 1.638,
+  "meshfound": true
+ },
+ {
+  "id": 10047,
+  "name": "10047",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 1.638,
+  "meshfound": true
+ },
+ {
+  "id": 10048,
+  "name": "10048",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 1.522,
+  "meshfound": true
+ },
+ {
+  "id": 10049,
+  "name": "10049",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 1.522,
+  "meshfound": true
+ },
+ {
+  "id": 10050,
+  "name": "Model",
+  "local": [
+   9.0,
+   9.0,
+   9.0
+  ],
+  "world": [
+   9.0,
+   9.0,
+   9.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10051,
+  "name": "Model",
+  "local": [
+   9.0,
+   9.0,
+   9.0
+  ],
+  "world": [
+   9.0,
+   9.0,
+   9.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10052,
+  "name": "Model",
+  "local": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "world": [
+   5.0,
+   5.0,
+   5.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10053,
+  "name": "Model",
+  "local": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "world": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10055,
+  "name": "Model",
+  "local": [
+   4.5,
+   4.5,
+   4.5
+  ],
+  "world": [
+   4.5,
+   4.5,
+   4.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10064,
+  "name": "Model",
+  "local": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "world": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10065,
+  "name": "Model",
+  "local": [
+   11.0,
+   11.0,
+   11.0
+  ],
+  "world": [
+   11.0,
+   11.0,
+   11.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10066,
+  "name": "10066",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 1.612,
+  "meshfound": true
+ },
+ {
+  "id": 10067,
+  "name": "model",
+  "local": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "world": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10068,
+  "name": "Model",
+  "local": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "world": [
+   3.0,
+   3.0,
+   3.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10069,
+  "name": "Model",
+  "local": [
+   4.0,
+   4.0,
+   4.0
+  ],
+  "world": [
+   4.0,
+   4.0,
+   4.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10072,
+  "name": "grape",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10073,
+  "name": "apple",
+  "local": [
+   1.5,
+   1.6,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.6,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10074,
+  "name": "lemon",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10087,
+  "name": "Model",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10095,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10101,
+  "name": "Model",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10102,
+  "name": "Model",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10103,
+  "name": "hen",
+  "local": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "world": [
+   1.5,
+   1.5,
+   1.5
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10114,
+  "name": "Model",
+  "local": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "world": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "h": null,
+  "meshfound": false
+ },
+ {
+  "id": 10120,
+  "name": "10120",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 1.315,
+  "meshfound": true
+ },
+ {
+  "id": 10123,
+  "name": "10123",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 1.803,
+  "meshfound": true
+ },
+ {
+  "id": 10151,
+  "name": "10151",
+  "local": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "world": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "h": 2.559,
+  "meshfound": true
+ }
+]

@@ -1,0 +1,2405 @@
+{
+ "items": [
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\+.png",
+   "from": [
+    61,
+    65
+   ],
+   "to": [
+    64,
+    68
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\close (2).png",
+   "from": [
+    42,
+    43
+   ],
+   "to": [
+    44,
+    44
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\ima1.png",
+   "from": [
+    330,
+    118
+   ],
+   "to": [
+    332,
+    120
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\ima2.png",
+   "from": [
+    336,
+    118
+   ],
+   "to": [
+    336,
+    120
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\vd (2).png",
+   "from": [
+    40,
+    31
+   ],
+   "to": [
+    40,
+    32
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\×.png",
+   "from": [
+    122,
+    124
+   ],
+   "to": [
+    124,
+    124
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\乐捏消除奇遇cbl.png",
+   "from": [
+    336,
+    118
+   ],
+   "to": [
+    336,
+    120
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\侧边栏 (2).png",
+   "from": [
+    54,
+    58
+   ],
+   "to": [
+    56,
+    60
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\侧边栏底板.png",
+   "from": [
+    312,
+    283
+   ],
+   "to": [
+    312,
+    284
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\按钮.png",
+   "from": [
+    217,
+    75
+   ],
+   "to": [
+    220,
+    76
+   ]
+  },
+  {
+   "path": "Assets\\AdSDK(1)\\Resources\\领取按钮.png",
+   "from": [
+    952,
+    211
+   ],
+   "to": [
+    952,
+    212
+   ]
+  },
+  {
+   "path": "Assets\\Feel\\NiceVibrations\\Demo\\_Common\\Sprites\\NV1x1White.png",
+   "from": [
+    1,
+    1
+   ],
+   "to": [
+    4,
+    4
+   ]
+  },
+  {
+   "path": "Assets\\Feel\\NiceVibrations\\Demo\\_Common\\Sprites\\NV3Cols.png",
+   "from": [
+    83,
+    64
+   ],
+   "to": [
+    84,
+    64
+   ]
+  },
+  {
+   "path": "Assets\\Feel\\NiceVibrations\\Demo\\_Common\\Sprites\\NVVerticalProgressBar.png",
+   "from": [
+    60,
+    155
+   ],
+   "to": [
+    60,
+    156
+   ]
+  },
+  {
+   "path": "Assets\\OPS\\Obfuscator\\Editor\\Gui\\Resources\\Button\\Off_Button.png",
+   "from": [
+    101,
+    33
+   ],
+   "to": [
+    104,
+    36
+   ]
+  },
+  {
+   "path": "Assets\\OPS\\Obfuscator\\Editor\\Gui\\Resources\\Button\\On_Button.png",
+   "from": [
+    101,
+    33
+   ],
+   "to": [
+    104,
+    36
+   ]
+  },
+  {
+   "path": "Assets\\OPS\\Obfuscator\\Editor\\Gui\\Resources\\Button\\On_Button_Pro.png",
+   "from": [
+    101,
+    33
+   ],
+   "to": [
+    104,
+    36
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\DefaultTemplate\\backgroundlandscape.png",
+   "from": [
+    844,
+    390
+   ],
+   "to": [
+    844,
+    392
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\DefaultTemplate\\backgroundportrait.png",
+   "from": [
+    375,
+    812
+   ],
+   "to": [
+    376,
+    812
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\DefaultTemplate\\images\\unity_logo.png",
+   "from": [
+    214,
+    80
+   ],
+   "to": [
+    216,
+    80
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\follow_icon.png",
+   "from": [
+    234,
+    238
+   ],
+   "to": [
+    236,
+    240
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\follow_icon_show.png",
+   "from": [
+    234,
+    238
+   ],
+   "to": [
+    236,
+    240
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\official_icon_about.png",
+   "from": [
+    198,
+    198
+   ],
+   "to": [
+    200,
+    200
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\official_icon_character.png",
+   "from": [
+    214,
+    63
+   ],
+   "to": [
+    216,
+    64
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\official_icon_character2.png",
+   "from": [
+    214,
+    63
+   ],
+   "to": [
+    216,
+    64
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\official_icon_show.png",
+   "from": [
+    214,
+    220
+   ],
+   "to": [
+    216,
+    220
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\ByteGame\\com.bytedance.starksdk\\Icons\\official_icon_show2.png",
+   "from": [
+    214,
+    220
+   ],
+   "to": [
+    216,
+    220
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\Demigiant\\DOTween\\Editor\\Imgs\\DOTweenIcon.png",
+   "from": [
+    93,
+    18
+   ],
+   "to": [
+    96,
+    20
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\Demigiant\\DOTween\\Editor\\Imgs\\DOTweenMiniIcon.png",
+   "from": [
+    9,
+    9
+   ],
+   "to": [
+    12,
+    12
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\Demigiant\\DOTween\\Editor\\Imgs\\Footer.png",
+   "from": [
+    194,
+    24
+   ],
+   "to": [
+    196,
+    24
+   ]
+  },
+  {
+   "path": "Assets\\Plugins\\Demigiant\\DOTween\\Editor\\Imgs\\Footer_dark.png",
+   "from": [
+    194,
+    24
+   ],
+   "to": [
+    196,
+    24
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\5.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\6.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\7.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\8.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\1\\StampTheme6_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\5.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\6.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\7.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\8.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\2\\StampTheme2_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\5.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\6.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\7.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\8.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\3\\StampTheme5_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\5.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\6.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\7.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\8.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\4\\StampTheme4_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\5.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\6.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\7.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\5\\StampTheme8_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\5.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\6.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\7.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\8.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\6\\StampTheme2_160_2.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\5.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\6.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\7.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\7\\StampTheme9_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\8\\1.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\8\\2.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\8\\3.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\8\\4.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\8\\5.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\8\\6.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\8\\StampTheme1_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\902.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\903.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\904.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\907.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\909.png",
+   "from": [
+    338,
+    338
+   ],
+   "to": [
+    340,
+    340
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\910.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\911.png",
+   "from": [
+    528,
+    258
+   ],
+   "to": [
+    528,
+    260
+   ]
+  },
+  {
+   "path": "Assets\\Resources\\albums\\900\\StampTheme7_160.png",
+   "from": [
+    106,
+    146
+   ],
+   "to": [
+    108,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\AddBtn.png",
+   "from": [
+    26,
+    29
+   ],
+   "to": [
+    28,
+    32
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\AdsGold.png",
+   "from": [
+    107,
+    100
+   ],
+   "to": [
+    108,
+    100
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Background_06.png",
+   "from": [
+    4,
+    585
+   ],
+   "to": [
+    4,
+    588
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\BlueCenter.png",
+   "from": [
+    150,
+    150
+   ],
+   "to": [
+    152,
+    152
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\BluePoint.png",
+   "from": [
+    90,
+    98
+   ],
+   "to": [
+    92,
+    100
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\BlueReceived.png",
+   "from": [
+    244,
+    185
+   ],
+   "to": [
+    244,
+    188
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\BlueWheel.png",
+   "from": [
+    510,
+    510
+   ],
+   "to": [
+    512,
+    512
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Btn_MainButton_Gray.Png",
+   "from": [
+    55,
+    145
+   ],
+   "to": [
+    56,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Btn_MainButton_Green.Png",
+   "from": [
+    55,
+    145
+   ],
+   "to": [
+    56,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Btn_MainButton_Red.Png",
+   "from": [
+    55,
+    145
+   ],
+   "to": [
+    56,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Btn_MainButton_Sky.Png",
+   "from": [
+    55,
+    145
+   ],
+   "to": [
+    56,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Btn_MainButton_Yellow.Png",
+   "from": [
+    55,
+    145
+   ],
+   "to": [
+    56,
+    148
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\CillectitionTitleBg.png",
+   "from": [
+    111,
+    93
+   ],
+   "to": [
+    112,
+    96
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\ComboBox+1_5_2.png",
+   "from": [
+    140,
+    103
+   ],
+   "to": [
+    140,
+    104
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\ComboLoading+1_5_2.png",
+   "from": [
+    90,
+    90
+   ],
+   "to": [
+    92,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\CubeOfTreasureBarBg.png",
+   "from": [
+    512,
+    34
+   ],
+   "to": [
+    512,
+    36
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\CubeOfTreasureBarMain.png",
+   "from": [
+    512,
+    23
+   ],
+   "to": [
+    512,
+    24
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Details_160.png",
+   "from": [
+    50,
+    54
+   ],
+   "to": [
+    52,
+    56
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_BasicFrame_Square10.png",
+   "from": [
+    87,
+    88
+   ],
+   "to": [
+    88,
+    88
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_CardFrame03_Bg_Blue.png",
+   "from": [
+    45,
+    144
+   ],
+   "to": [
+    48,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_CardFrame03_Bg_Dim.png",
+   "from": [
+    45,
+    144
+   ],
+   "to": [
+    48,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_CardFrame03_Bg_Green.png",
+   "from": [
+    45,
+    144
+   ],
+   "to": [
+    48,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_CardFrame03_Bg_Orange.png",
+   "from": [
+    45,
+    144
+   ],
+   "to": [
+    48,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_CardFrame03_Bg_Purple.png",
+   "from": [
+    45,
+    144
+   ],
+   "to": [
+    48,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_CardFrame04_Bg_n.png",
+   "from": [
+    69,
+    210
+   ],
+   "to": [
+    72,
+    212
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_ItemFrame01_Color_Purple.png",
+   "from": [
+    177,
+    188
+   ],
+   "to": [
+    180,
+    188
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_ItemFrame01_Color_Yellow.png",
+   "from": [
+    177,
+    188
+   ],
+   "to": [
+    180,
+    188
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_ItemFrame03_Purple.png",
+   "from": [
+    60,
+    119
+   ],
+   "to": [
+    60,
+    120
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_ItemFrame06_Yellow.png",
+   "from": [
+    122,
+    142
+   ],
+   "to": [
+    124,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_ListFrame07_s.png",
+   "from": [
+    40,
+    49
+   ],
+   "to": [
+    40,
+    52
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_ListFrame12_Yellow.png",
+   "from": [
+    61,
+    164
+   ],
+   "to": [
+    64,
+    164
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Frame_StageFrame_n_Yellow.png",
+   "from": [
+    213,
+    245
+   ],
+   "to": [
+    216,
+    248
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Gold1.png",
+   "from": [
+    200,
+    174
+   ],
+   "to": [
+    200,
+    176
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Gold2.png",
+   "from": [
+    200,
+    174
+   ],
+   "to": [
+    200,
+    176
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Gold3.png",
+   "from": [
+    200,
+    174
+   ],
+   "to": [
+    200,
+    176
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Gold4.png",
+   "from": [
+    200,
+    174
+   ],
+   "to": [
+    200,
+    176
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Gold5.png",
+   "from": [
+    200,
+    174
+   ],
+   "to": [
+    200,
+    176
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Gold6.png",
+   "from": [
+    200,
+    174
+   ],
+   "to": [
+    200,
+    176
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\GoldBox.png",
+   "from": [
+    62,
+    64
+   ],
+   "to": [
+    64,
+    64
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\GreenBtn2.png",
+   "from": [
+    52,
+    74
+   ],
+   "to": [
+    52,
+    76
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\GreenProgressBar.png",
+   "from": [
+    464,
+    34
+   ],
+   "to": [
+    464,
+    36
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\HardGameIcon.png",
+   "from": [
+    29,
+    27
+   ],
+   "to": [
+    32,
+    28
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\HardLevelBox.png",
+   "from": [
+    190,
+    88
+   ],
+   "to": [
+    192,
+    88
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Icon_PictoIcon_Close01.png",
+   "from": [
+    49,
+    53
+   ],
+   "to": [
+    52,
+    56
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Icon_PictoIcon_Timer.png",
+   "from": [
+    61,
+    70
+   ],
+   "to": [
+    64,
+    72
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Icon_ShopIcon_Gold0.png",
+   "from": [
+    206,
+    153
+   ],
+   "to": [
+    208,
+    156
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Icon_ShopIcon_Gold1.png",
+   "from": [
+    217,
+    155
+   ],
+   "to": [
+    220,
+    156
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Icon_ShopIcon_Gold2.png",
+   "from": [
+    230,
+    177
+   ],
+   "to": [
+    232,
+    180
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Icon_ShopIcon_Gold3.png",
+   "from": [
+    269,
+    207
+   ],
+   "to": [
+    272,
+    208
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Label_TitleFlag01_Orange.png",
+   "from": [
+    820,
+    231
+   ],
+   "to": [
+    820,
+    232
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Label_TitleFlag01_Red.png",
+   "from": [
+    820,
+    231
+   ],
+   "to": [
+    820,
+    232
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Label_TitleRibbon_Green.png",
+   "from": [
+    257,
+    141
+   ],
+   "to": [
+    260,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Label_TitleRibbon_Yellow.png",
+   "from": [
+    257,
+    141
+   ],
+   "to": [
+    260,
+    144
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LeaderboardBox.png",
+   "from": [
+    94,
+    96
+   ],
+   "to": [
+    96,
+    96
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LeaderboardNameBox.png",
+   "from": [
+    70,
+    42
+   ],
+   "to": [
+    72,
+    44
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LeaderboardTitleBox.png",
+   "from": [
+    57,
+    71
+   ],
+   "to": [
+    60,
+    72
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\levelBarBg.png",
+   "from": [
+    48,
+    31
+   ],
+   "to": [
+    48,
+    32
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LevelBox.png",
+   "from": [
+    68,
+    118
+   ],
+   "to": [
+    68,
+    120
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LevelLoading1.png",
+   "from": [
+    110,
+    16
+   ],
+   "to": [
+    112,
+    16
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LevelLoading3.png",
+   "from": [
+    154,
+    16
+   ],
+   "to": [
+    156,
+    16
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\light.png",
+   "from": [
+    296,
+    245
+   ],
+   "to": [
+    296,
+    248
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LoadingBar.png",
+   "from": [
+    256,
+    21
+   ],
+   "to": [
+    256,
+    24
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\LoadingBG.png",
+   "from": [
+    1242,
+    2208
+   ],
+   "to": [
+    1244,
+    2208
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Medal1.png",
+   "from": [
+    90,
+    90
+   ],
+   "to": [
+    92,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Medal1_0.png",
+   "from": [
+    90,
+    90
+   ],
+   "to": [
+    92,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Medal2.png",
+   "from": [
+    90,
+    90
+   ],
+   "to": [
+    92,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Medal2_0.png",
+   "from": [
+    90,
+    90
+   ],
+   "to": [
+    92,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Medal3.png",
+   "from": [
+    90,
+    90
+   ],
+   "to": [
+    92,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Medal3_0.png",
+   "from": [
+    90,
+    90
+   ],
+   "to": [
+    92,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\NameBox.png",
+   "from": [
+    466,
+    36
+   ],
+   "to": [
+    468,
+    36
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\PackTitle.png",
+   "from": [
+    378,
+    512
+   ],
+   "to": [
+    380,
+    512
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Play_Roulette_wheel.png",
+   "from": [
+    970,
+    970
+   ],
+   "to": [
+    972,
+    972
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Popup_00_BottomGlow.png",
+   "from": [
+    4,
+    186
+   ],
+   "to": [
+    4,
+    188
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Popup_Frame03.png",
+   "from": [
+    49,
+    492
+   ],
+   "to": [
+    52,
+    492
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\ProgressLoseLoading.png",
+   "from": [
+    448,
+    38
+   ],
+   "to": [
+    448,
+    40
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\PropsAddBtn.png",
+   "from": [
+    46,
+    40
+   ],
+   "to": [
+    48,
+    40
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\recovery-icon.png",
+   "from": [
+    50,
+    50
+   ],
+   "to": [
+    52,
+    52
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\RecoveryIconBox.png",
+   "from": [
+    238,
+    52
+   ],
+   "to": [
+    240,
+    52
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\red-tips.png",
+   "from": [
+    26,
+    29
+   ],
+   "to": [
+    28,
+    32
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\ShopBattlePassBounsBank.png",
+   "from": [
+    362,
+    202
+   ],
+   "to": [
+    364,
+    204
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\ShopPropsBox.png",
+   "from": [
+    64,
+    45
+   ],
+   "to": [
+    64,
+    48
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\ShopTitleBox.png",
+   "from": [
+    14,
+    64
+   ],
+   "to": [
+    16,
+    64
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Slider.png",
+   "from": [
+    50,
+    61
+   ],
+   "to": [
+    52,
+    64
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Slider02_Frame.png",
+   "from": [
+    29,
+    44
+   ],
+   "to": [
+    32,
+    44
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Slider10_Icon.png",
+   "from": [
+    56,
+    61
+   ],
+   "to": [
+    56,
+    64
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Slider11_Fill_Yellow.png",
+   "from": [
+    220,
+    14
+   ],
+   "to": [
+    220,
+    16
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\stamp-book-160.png",
+   "from": [
+    754,
+    1214
+   ],
+   "to": [
+    756,
+    1216
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\stamp-box-160.png",
+   "from": [
+    61,
+    50
+   ],
+   "to": [
+    64,
+    52
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampExplanation1.png",
+   "from": [
+    190,
+    174
+   ],
+   "to": [
+    192,
+    176
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampExplanation2.png",
+   "from": [
+    246,
+    246
+   ],
+   "to": [
+    248,
+    248
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampFlag_160.png",
+   "from": [
+    115,
+    92
+   ],
+   "to": [
+    116,
+    92
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampLoadingBg_160.png",
+   "from": [
+    62,
+    36
+   ],
+   "to": [
+    64,
+    36
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampLockBox1_160.png",
+   "from": [
+    380,
+    202
+   ],
+   "to": [
+    380,
+    204
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampLockBox2_160.png",
+   "from": [
+    201,
+    383
+   ],
+   "to": [
+    204,
+    384
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampLockBox_160.png",
+   "from": [
+    210,
+    210
+   ],
+   "to": [
+    212,
+    212
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampRewardsLing_160.png",
+   "from": [
+    202,
+    28
+   ],
+   "to": [
+    204,
+    28
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampTable_160.png",
+   "from": [
+    138,
+    120
+   ],
+   "to": [
+    140,
+    120
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StampTitle_160.png",
+   "from": [
+    360,
+    114
+   ],
+   "to": [
+    360,
+    116
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\StatusBarBtn_Add_Green.png",
+   "from": [
+    49,
+    53
+   ],
+   "to": [
+    52,
+    56
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\TabBox.png",
+   "from": [
+    12,
+    110
+   ],
+   "to": [
+    12,
+    112
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\TabBoxChoose.png",
+   "from": [
+    33,
+    31
+   ],
+   "to": [
+    36,
+    32
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\TabLine.png",
+   "from": [
+    2,
+    11
+   ],
+   "to": [
+    4,
+    12
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\Toggle_Check_Green.png",
+   "from": [
+    102,
+    114
+   ],
+   "to": [
+    104,
+    116
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\VerticalBar.png",
+   "from": [
+    2,
+    1280
+   ],
+   "to": [
+    4,
+    1280
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\VictoryTitle.png",
+   "from": [
+    128,
+    118
+   ],
+   "to": [
+    128,
+    120
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\YellowCenter.png",
+   "from": [
+    150,
+    150
+   ],
+   "to": [
+    152,
+    152
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\YellowLight1.png",
+   "from": [
+    38,
+    38
+   ],
+   "to": [
+    40,
+    40
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\YellowLight2.png",
+   "from": [
+    38,
+    38
+   ],
+   "to": [
+    40,
+    40
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\YellowPoint.png",
+   "from": [
+    90,
+    98
+   ],
+   "to": [
+    92,
+    100
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\YellowReceived.png",
+   "from": [
+    244,
+    185
+   ],
+   "to": [
+    244,
+    188
+   ]
+  },
+  {
+   "path": "Assets\\Textures\\YellowWheel.png",
+   "from": [
+    510,
+    510
+   ],
+   "to": [
+    512,
+    512
+   ]
+  }
+ ],
+ "skipped_multi": [
+  "Assets\\Textures\\PackTitle.png"
+ ]
+}
