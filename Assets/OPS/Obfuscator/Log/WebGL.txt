@@ -30721,6 +30721,7 @@
 [Debug][OPS.OBF][Setup] Found dependency directories (38):
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\MonoBleedingEdge\lib\mono\unityjit-win32
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\Managed\UnityEngine
+  - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\PlaybackEngines\WebGLSupport\Managed
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\MonoBleedingEdge\lib\mono\unityjit-win32\Facades
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\Managed
   - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\PlaybackEngines\WebGLSupport
@@ -30747,7 +30748,6 @@
   - D:\unitystudy\project\huoguixiaochu\Assets\OPS\Plugins\Json
   - D:\unitystudy\project\huoguixiaochu\Library\PackageCache\com.unity.nuget.newtonsoft-json@3.2.1\Runtime
   - D:\unitystudy\project\huoguixiaochu\Library\PackageCache\com.unity.visualscripting@1.9.4\Editor\VisualScripting.Core\EditorAssetResources
-  - D:\unitystudy\engine\2022.3.62f3c1\Editor\Data\PlaybackEngines\WebGLSupport\Managed
   - Assets\Plugins\ByteGame\com.bytedance.starksdk
   - Assets\Plugins\Demigiant\DOTween
   - Assets\OPS\Plugins\Json
@@ -30944,21 +30944,3 @@
 [Debug][OPS.OBF][OnPostAssetsBuild] Unload Obfuscator Settings
 [Debug][OPS.OBF][OnPostAssetsBuild] Unload DataContainer
 [Info][OPS.OBF][OnPostAssetsBuild] Finished PostAssetsBuild!
-[Info][OPS.OBF][Setup] Active Editor Platform: WindowsEditorPlatform
-[Info][OPS.OBF][Setup] Active Build Platform: DefaultBuildPlatform
-[Info][OPS.OBF][Setup] Start 'PostBuild' process.
-[Info][OPS.OBF][Setup] Load Project
-[Debug][OPS.OBF][Setup] Load DataContainer
-[Debug][OPS.OBF][Setup] Load Obfuscator Settings
-[Debug][OPS.OBF][Setup] Load Pipeline Components
-[Debug][OPS.OBF][Setup] Found Components (1):
-  - Post Process Unity MonoBehaviour Assets (Post Process Unity MonoBehaviour Assets)
-
-[Debug][OPS.OBF][Setup] Load Pipeline
-[Info][OPS.OBF][OnPostBuild] Process component Post Process Unity MonoBehaviour Assets
-[Info][OPS.OBF][OnPostBuild] Unload Project
-[Debug][OPS.OBF][OnPostBuild] Unload Pipeline
-[Debug][OPS.OBF][OnPostBuild] Unload Pipeline Components
-[Debug][OPS.OBF][OnPostBuild] Unload Obfuscator Settings
-[Debug][OPS.OBF][OnPostBuild] Unload DataContainer
-[Info][OPS.OBF][OnPostBuild] Finished PostBuild!
