@@ -1,0 +1,847 @@
+[
+ {
+  "path": "Supermarket_Pack/Catalogue.jpg",
+  "size": 1130398,
+  "guid": "e1a4907959cf4eb4ca74a99562f8b7b1"
+ },
+ {
+  "path": "AdSDK(1)/Resources/logo.png",
+  "size": 774811,
+  "guid": "88ea597c9f58e2e4ea020513204d75f9"
+ },
+ {
+  "path": "AdSDK(1)/Resources/雪落无声闯关600.png",
+  "size": 727527,
+  "guid": "3c38c8b1c2a138d4a8f6266dfd447a34"
+ },
+ {
+  "path": "Textures/stamp-book-160.png",
+  "size": 548001,
+  "guid": "c63ca35850fdc604aac674dec5566142"
+ },
+ {
+  "path": "Resources/Wares/10151/p7_shop_model_cake06_color1.png",
+  "size": 292751,
+  "guid": "5151d6bae51c7f14796de74901cbf577"
+ },
+ {
+  "path": "Resources/Wares/10066/p2_shop_model_puffed1_color1.png",
+  "size": 277370,
+  "guid": "555b35257ff69ab4eb944582515c31f2"
+ },
+ {
+  "path": "Resources/Wares/10049/p2_shop_model_flour2_color2.png",
+  "size": 275288,
+  "guid": "7604d8bc557a5324398120e632955296"
+ },
+ {
+  "path": "Resources/Wares/10048/p2_shop_model_flour2_color1.png",
+  "size": 275086,
+  "guid": "4bfd76ca1172d52469c58f1b9ce97864"
+ },
+ {
+  "path": "Resources/Wares/10120/p5_shop_model_10_color1.png",
+  "size": 274146,
+  "guid": "6cdc27aee580f4349b31a0f5fcb0b3e6"
+ },
+ {
+  "path": "Resources/Wares/10046/p2_shop_model_cream1_color2.png",
+  "size": 273405,
+  "guid": "b8a549380d2a601409f74bf1d2b6803b"
+ },
+ {
+  "path": "Resources/Wares/10047/p2_shop_model_cream1_color3.png",
+  "size": 269978,
+  "guid": "42e56d847730ecc44b8cce1949283121"
+ },
+ {
+  "path": "Resources/albums/6/8.png",
+  "size": 174472,
+  "guid": "8cfe1604526f8f1408017cd363d6bf85"
+ },
+ {
+  "path": "Resources/albums/6/7.png",
+  "size": 164586,
+  "guid": "d3368bf8cac63ac49bc9254ee082ac90"
+ },
+ {
+  "path": "Resources/albums/6/6.png",
+  "size": 159949,
+  "guid": "affa051c789b0dc40b7379284abc07cf"
+ },
+ {
+  "path": "Resources/albums/6/1.png",
+  "size": 158631,
+  "guid": "7ee5e05b32471384c98c11f3c66090ec"
+ },
+ {
+  "path": "Resources/albums/6/5.png",
+  "size": 158449,
+  "guid": "3852aa37c6df5be4785cc065c80cf611"
+ },
+ {
+  "path": "Resources/albums/6/2.png",
+  "size": 154792,
+  "guid": "1de087a6b79a2414b925e0b16ecd0a4a"
+ },
+ {
+  "path": "Textures/YellowBox.png",
+  "size": 154553,
+  "guid": "43b4892445c355543bcc2cf2eed1e303"
+ },
+ {
+  "path": "Resources/albums/6/3.png",
+  "size": 153803,
+  "guid": "1a2305a7dfd1be54e899c6331bb0e1e2"
+ },
+ {
+  "path": "Resources/albums/6/4.png",
+  "size": 151619,
+  "guid": "d93f697976c5b664c94381f11ed877fc"
+ },
+ {
+  "path": "Resources/albums/5/6.png",
+  "size": 151430,
+  "guid": "a55c89171621a6a4d8f66247daeca180"
+ },
+ {
+  "path": "Resources/albums/4/8.png",
+  "size": 149283,
+  "guid": "99e83c5cb75152c47abb72f6db93a2f0"
+ },
+ {
+  "path": "Textures/HomeBg.png",
+  "size": 148874,
+  "guid": "d5b164f341255d144928425fbfb42df9"
+ },
+ {
+  "path": "Resources/albums/8/5.png",
+  "size": 142233,
+  "guid": "0de6b0135283fd04785c89e1601441d0"
+ },
+ {
+  "path": "Resources/albums/8/6.png",
+  "size": 141001,
+  "guid": "715516e26aa7bac4cb5ee86d0fc86b00"
+ },
+ {
+  "path": "Resources/albums/5/7.png",
+  "size": 140909,
+  "guid": "e578488a3b89b3c4eaa88da6f99f434a"
+ },
+ {
+  "path": "Resources/Wares/10123/p5_shop_model_13_color1.png",
+  "size": 140017,
+  "guid": "8e840efaea4862a49a62cd052d08cb6f"
+ },
+ {
+  "path": "Resources/albums/8/2.png",
+  "size": 138625,
+  "guid": "b5e322099e0b9c34daf77cf4b51345bb"
+ },
+ {
+  "path": "Resources/albums/8/3.png",
+  "size": 137972,
+  "guid": "9187f6e810abcf949bfc238bda6685c8"
+ },
+ {
+  "path": "Resources/albums/4/6.png",
+  "size": 137362,
+  "guid": "57569197d52c3354b875add42b871a05"
+ },
+ {
+  "path": "Resources/albums/8/1.png",
+  "size": 136516,
+  "guid": "8ce630a685a08ed478dc34c36e97f71f"
+ },
+ {
+  "path": "Resources/albums/4/3.png",
+  "size": 134908,
+  "guid": "280c8dc28caa9f1439dd290820a6cc10"
+ },
+ {
+  "path": "Resources/albums/8/4.png",
+  "size": 134403,
+  "guid": "97e0ddda8c4627c47be5f8cd3265579f"
+ },
+ {
+  "path": "Resources/albums/4/7.png",
+  "size": 133927,
+  "guid": "088214f6d787e554f91f3ac7cebc3f43"
+ },
+ {
+  "path": "Resources/albums/5/3.png",
+  "size": 133831,
+  "guid": "c9b0b997d6ecc2d428eb49e14d822b52"
+ },
+ {
+  "path": "Resources/albums/4/2.png",
+  "size": 133796,
+  "guid": "3a86304edbc6b8947994b2dc9f16dc55"
+ },
+ {
+  "path": "Resources/albums/5/5.png",
+  "size": 133705,
+  "guid": "26761091a7bf3ea409553aa4fcea7923"
+ },
+ {
+  "path": "Resources/albums/4/1.png",
+  "size": 133604,
+  "guid": "1bca81df23be1bd4badb1cc46007c451"
+ },
+ {
+  "path": "Resources/albums/4/5.png",
+  "size": 133448,
+  "guid": "f06b77f4ff3519d4685871976b775786"
+ },
+ {
+  "path": "Resources/albums/4/4.png",
+  "size": 133153,
+  "guid": "12d526208b04ddf46af29bccf096b572"
+ },
+ {
+  "path": "Resources/albums/3/8.png",
+  "size": 132217,
+  "guid": "62fecc139db0d8b48bef1ad614ffd2e4"
+ },
+ {
+  "path": "Resources/albums/5/2.png",
+  "size": 132050,
+  "guid": "ea044e8ddbb63c04dba6b73535e203cb"
+ },
+ {
+  "path": "Resources/albums/900/911.png",
+  "size": 125703,
+  "guid": "367c3405db952f7499c8a6ee7812bad4"
+ },
+ {
+  "path": "Resources/albums/900/907.png",
+  "size": 125477,
+  "guid": "35fd5eaa78b88234b998e4c5a178d082"
+ },
+ {
+  "path": "Resources/albums/5/4.png",
+  "size": 125231,
+  "guid": "7d4f4dea45f574647a91cecf330a31f0"
+ },
+ {
+  "path": "Resources/albums/7/6.png",
+  "size": 123928,
+  "guid": "ae296b5ab2ac9f14280d97601d87f5e7"
+ },
+ {
+  "path": "Resources/albums/900/909.png",
+  "size": 123705,
+  "guid": "89ee741c6f3acb740b154ab8be531e5c"
+ },
+ {
+  "path": "Resources/albums/5/1.png",
+  "size": 121358,
+  "guid": "ca3c3e8076d3be04ca3af653b0b100bd"
+ },
+ {
+  "path": "Resources/albums/900/904.png",
+  "size": 120929,
+  "guid": "d20dffa24311c75478135a8d4697f0f1"
+ },
+ {
+  "path": "Resources/albums/900/903.png",
+  "size": 119930,
+  "guid": "3ad77d6130e6c08489bbf2793718c193"
+ },
+ {
+  "path": "Resources/albums/900/910.png",
+  "size": 119418,
+  "guid": "31076d7b3cfb8a84f866ad3647cc5e16"
+ },
+ {
+  "path": "Resources/albums/7/7.png",
+  "size": 118217,
+  "guid": "1634347b7fd39f241b4faea45beba44d"
+ },
+ {
+  "path": "Resources/albums/900/902.png",
+  "size": 117350,
+  "guid": "97ab75369922e104aa274d1390e26e1a"
+ },
+ {
+  "path": "Resources/albums/3/2.png",
+  "size": 116964,
+  "guid": "34d7751343ffc6840bf515ab74cdc25e"
+ },
+ {
+  "path": "Resources/albums/7/3.png",
+  "size": 116818,
+  "guid": "bded2badafdf3af4f96deb7b398616ee"
+ },
+ {
+  "path": "Resources/albums/7/5.png",
+  "size": 116671,
+  "guid": "37f16b760010e8247b3589501b0546dd"
+ },
+ {
+  "path": "Resources/albums/3/5.png",
+  "size": 113894,
+  "guid": "8d55a957aa9bd1c42ba7edeeb0c1ecdf"
+ },
+ {
+  "path": "Resources/albums/3/3.png",
+  "size": 112994,
+  "guid": "f5e7ddf3e9d6e2d41939e48aec7a16c3"
+ },
+ {
+  "path": "Resources/albums/3/6.png",
+  "size": 112823,
+  "guid": "de45d421063370e4ebe311bcd7959af2"
+ },
+ {
+  "path": "Resources/albums/7/2.png",
+  "size": 111864,
+  "guid": "2886acf277840b8479d7d719ecc1e684"
+ },
+ {
+  "path": "Resources/albums/7/1.png",
+  "size": 111704,
+  "guid": "5220f227d243fb04a87e15a5953ad7c4"
+ },
+ {
+  "path": "Resources/albums/3/7.png",
+  "size": 111675,
+  "guid": "8ed226ecd841c664186474bee321cf57"
+ },
+ {
+  "path": "Resources/albums/3/1.png",
+  "size": 111166,
+  "guid": "32ca6fb27e7b4c54e95cb377014e67c0"
+ },
+ {
+  "path": "Resources/albums/3/4.png",
+  "size": 110063,
+  "guid": "e0e55fb9c5dfdf4429be28e1dc8515a9"
+ },
+ {
+  "path": "Resources/albums/7/4.png",
+  "size": 108783,
+  "guid": "47f9153a69cec534e8dd7034d95d3a59"
+ },
+ {
+  "path": "Textures/MTB_steer_blindbox_ani.png",
+  "size": 97450,
+  "guid": "ece015a3f8dad744cab8397d2f9f60db"
+ },
+ {
+  "path": "Textures/Stamp_160.png",
+  "size": 93438,
+  "guid": "7782fd43a9b78bd409877aad037d7665"
+ },
+ {
+  "path": "Textures/StampBooks_160.png",
+  "size": 92069,
+  "guid": "7a42e1685ca2f4645bb4baa186df8d67"
+ },
+ {
+  "path": "Textures/Icon_ShopIcon_Gold4.png",
+  "size": 71908,
+  "guid": "61725b696bb9b4c73bb7f577825b65b2"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/DefaultTemplate/backgroundlandscape.png",
+  "size": 71072,
+  "guid": "43df097a4aeb5794ab1947f2a220d921"
+ },
+ {
+  "path": "Textures/YellowWheel.png",
+  "size": 59325,
+  "guid": "ef994d1b74c738a4981a6ec9870c345c"
+ },
+ {
+  "path": "Textures/StampBox1_160.png",
+  "size": 57075,
+  "guid": "f75cb7b2ca0e61d4c971489e2b8ca73b"
+ },
+ {
+  "path": "Textures/ShopGold2.png",
+  "size": 47134,
+  "guid": "78ac18d9f6ad240ae9d9fae9ed561b09"
+ },
+ {
+  "path": "Textures/Icon_ShopIcon_Gold3.png",
+  "size": 42467,
+  "guid": "8222ee04859dd4fe5b07c16b5439f249"
+ },
+ {
+  "path": "AdSDK(1)/Resources/ima2.png",
+  "size": 40239,
+  "guid": "31aeabf6d581673449719fbaaf60daae"
+ },
+ {
+  "path": "Textures/StampExplanation2.png",
+  "size": 38864,
+  "guid": "6e481a3aee560454b9414def60edcafa"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/DefaultTemplate/backgroundportrait.png",
+  "size": 38642,
+  "guid": "9360232bca141b94e867052c28149e47"
+ },
+ {
+  "path": "Textures/ShopGold1.png",
+  "size": 33233,
+  "guid": "c7d07daebf43647cf9b45a0f1332393c"
+ },
+ {
+  "path": "Textures/Icon/icon/prop17.png",
+  "size": 33198,
+  "guid": "019bbb83df1c9854b951b92ef6e672ce"
+ },
+ {
+  "path": "Textures/Icon/icon/prop18.png",
+  "size": 29453,
+  "guid": "2e78236452fd7554b9376f7de9b4584b"
+ },
+ {
+  "path": "Textures/Icon_ShopIcon_Gold2.png",
+  "size": 25489,
+  "guid": "928516686caa643f5b6615dc945cff34"
+ },
+ {
+  "path": "Textures/Icon/icon/prop14.png",
+  "size": 25357,
+  "guid": "ec177b9788da08e4f9608cb9b3ddf846"
+ },
+ {
+  "path": "Resources/albums/900/StampTheme7_160.png",
+  "size": 23897,
+  "guid": "25d2c37fccaf88b4691e8e83ec6214db"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/Icons/follow_icon_show.png",
+  "size": 23122,
+  "guid": "c9ee342b0f3c04acf8d075af65451878"
+ },
+ {
+  "path": "Plugins/Demigiant/DOTween/Editor/Imgs/Header.jpg",
+  "size": 22787,
+  "guid": "78a59ca99f8987941adb61f9e14a06a7"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/Icons/follow_icon.png",
+  "size": 21279,
+  "guid": "77186c949fe9b45368e85d67bdca4525"
+ },
+ {
+  "path": "Textures/Icon_ShopIcon_Gold1.png",
+  "size": 20467,
+  "guid": "2340e003a4a6745a8929491f3b365cea"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/Icons/official_icon_show.png",
+  "size": 18707,
+  "guid": "6218621b45782412eaafab13a2145835"
+ },
+ {
+  "path": "Textures/Icon/icon/prop21.png",
+  "size": 18300,
+  "guid": "834d38e44b6fe7b41a664d033164e21b"
+ },
+ {
+  "path": "Textures/Icon/icon/prop12.png",
+  "size": 17525,
+  "guid": "2bf7a7ba09ea88941ae652133304cca6"
+ },
+ {
+  "path": "Textures/Icon/icon/prop41.png",
+  "size": 17440,
+  "guid": "f4c40f7646ccc8f459044fca3c0a2776"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/Icons/official_icon_show2.png",
+  "size": 17367,
+  "guid": "9031c5886340d44cfb5388e8fc197bbf"
+ },
+ {
+  "path": "Textures/StampExplanation1.png",
+  "size": 16659,
+  "guid": "5634c45ee6e86fc48acc45181b906b1a"
+ },
+ {
+  "path": "Textures/Icon/icon/prop1.png",
+  "size": 14220,
+  "guid": "fbc06c2f901310940a7e36982a00b5ca"
+ },
+ {
+  "path": "Textures/Frame_ItemFrame01_Color_Purple.png",
+  "size": 13667,
+  "guid": "10d23572713d041c596abf5c00be11dc"
+ },
+ {
+  "path": "Textures/YellowReceived.png",
+  "size": 13507,
+  "guid": "81427fc94720b7c4598765017ec3a330"
+ },
+ {
+  "path": "Textures/LevelWheel.png",
+  "size": 13289,
+  "guid": "86f865fed965e644c92b14ceb060dc49"
+ },
+ {
+  "path": "Textures/YellowCenter.png",
+  "size": 12419,
+  "guid": "2d047b8c34f0e214ab43209fa926a47b"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/DefaultTemplate/images/unity_logo.png",
+  "size": 9664,
+  "guid": "3b28c6d5932c872468d41088700fbbc8"
+ },
+ {
+  "path": "Textures/AdsGold.png",
+  "size": 8780,
+  "guid": "2d50484ff1903aa44aa1b6ddcca33be9"
+ },
+ {
+  "path": "Textures/BattlePassGifeIcon.png",
+  "size": 7230,
+  "guid": "8494b2886b8b84d4f9c4a758b8cdabad"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/Icons/official_icon_character.png",
+  "size": 6606,
+  "guid": "158829f7bd8114d9aae5efdebaef6750"
+ },
+ {
+  "path": "Textures/GreenBtn0.png",
+  "size": 6108,
+  "guid": "b7e3737681bbbf04198b5c77f40a693c"
+ },
+ {
+  "path": "Textures/YellowPoint.png",
+  "size": 5565,
+  "guid": "3a1d3ce6d0089ef4bbf287ac4dd347e4"
+ },
+ {
+  "path": "AdSDK(1)/Resources/Tip_NoAd.png",
+  "size": 5544,
+  "guid": "b76c74efba05fdc41962e125562f125f"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/Icons/official_icon_character2.png",
+  "size": 5334,
+  "guid": "22cb1e98db1f94cc288188e33e4e612e"
+ },
+ {
+  "path": "Textures/Default-Particle.png",
+  "size": 5270,
+  "guid": "c987dfdeabb324ca598104a753bc4418"
+ },
+ {
+  "path": "Textures/Default-Particle_1.png",
+  "size": 5270,
+  "guid": "a1a2c29d7f15346b392de78558035659"
+ },
+ {
+  "path": "Textures/Default-Particle_2.png",
+  "size": 5270,
+  "guid": "f293c39d3ca704f8ead6f41211d40893"
+ },
+ {
+  "path": "Textures/Default-Particle_3.png",
+  "size": 5270,
+  "guid": "68defe58e813340d59ac563be1a1826e"
+ },
+ {
+  "path": "Textures/StampLockBox2_160.png",
+  "size": 5220,
+  "guid": "4dac93ebb1fca0347a9341d03284ec22"
+ },
+ {
+  "path": "Plugins/ByteGame/com.bytedance.starksdk/Icons/official_icon_about.png",
+  "size": 4814,
+  "guid": "0d28442e02ac34dd1ae96b16c36ff422"
+ },
+ {
+  "path": "Textures/Medal1_0.png",
+  "size": 4755,
+  "guid": "c2c6cc65dc2189d439f1ce14baad579c"
+ },
+ {
+  "path": "Feel/NiceVibrations/Scripts/Components/Icons/HapticSourceIcon.png",
+  "size": 4751,
+  "guid": "7c1be57d46a3143daa1fe62dbc59772f"
+ },
+ {
+  "path": "Textures/Medal3_0.png",
+  "size": 4471,
+  "guid": "772acf459226a944fb0f93e02f0f06c5"
+ },
+ {
+  "path": "Plugins/Demigiant/DOTween/Editor/Imgs/Footer_dark.png",
+  "size": 4429,
+  "guid": "519694efe2bb2914788b151fbd8c01f4"
+ },
+ {
+  "path": "Plugins/Demigiant/DOTween/Editor/Imgs/Footer.png",
+  "size": 4409,
+  "guid": "7051dba417b3d53409f2918f1ea4938d"
+ },
+ {
+  "path": "Textures/StampTitle_160.png",
+  "size": 4352,
+  "guid": "321171aec9ccecb4c8332480d5e6838b"
+ },
+ {
+  "path": "Textures/Medal2_0.png",
+  "size": 4310,
+  "guid": "42d49b2e595052446b00a222f185c989"
+ },
+ {
+  "path": "Textures/Settingicon.png",
+  "size": 4125,
+  "guid": "999f32deeb621cb43b2282ea9990c95e"
+ },
+ {
+  "path": "Feel/NiceVibrations/Scripts/Components/Icons/HapticReceiverIcon.png",
+  "size": 4018,
+  "guid": "24c63d27288824cf68c83ec01e0f3643"
+ },
+ {
+  "path": "Textures/TabStampIcon_160.png",
+  "size": 3856,
+  "guid": "011ca38702f98d240a56b227e4650a15"
+ },
+ {
+  "path": "Textures/stamp-box-160.png",
+  "size": 3675,
+  "guid": "f54c4bde1d9dfb04bbed1f604c63dcf8"
+ },
+ {
+  "path": "Textures/Background_ScreenDimed_Navy.png",
+  "size": 3671,
+  "guid": "1f5b3d0c32c8341e8bbf75f4859dbca7"
+ },
+ {
+  "path": "Textures/StampTable_160.png",
+  "size": 3601,
+  "guid": "1381935db2dbf504ba599da2cb8ea491"
+ },
+ {
+  "path": "Textures/Pictoicon_Lock.Png",
+  "size": 3374,
+  "guid": "37f96e03563fe46159e2101ce9312f7b"
+ },
+ {
+  "path": "AdSDK(1)/Resources/+.png",
+  "size": 2913,
+  "guid": "74f736d4162b47f41ae8b552335d084a"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/BugQuestion.png",
+  "size": 2792,
+  "guid": "fb5e7efc0efd7a24d9e748598b5661b2"
+ },
+ {
+  "path": "Textures/Btn_MainButton_Sky.Png",
+  "size": 2711,
+  "guid": "362cdbc283a1c43a7abec33080b04398"
+ },
+ {
+  "path": "Textures/StampCabinet_160.png",
+  "size": 2342,
+  "guid": "7ebc744bea87e3d4c983a3ac3f804975"
+ },
+ {
+  "path": "Textures/StampFlag_160.png",
+  "size": 2275,
+  "guid": "649d2e70b0b603a498e7630f84c0f20f"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Button/On_Button.png",
+  "size": 2235,
+  "guid": "b11b18443dcf17740aec9c975a220078"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Button/On_Button_Pro.png",
+  "size": 2137,
+  "guid": "9a0c4af005d9e33448bb48209a517c03"
+ },
+ {
+  "path": "Textures/Popup_00_BottomGlow.png",
+  "size": 2006,
+  "guid": "b6c812e9e15084444899825718ee6b6c"
+ },
+ {
+  "path": "Textures/LoadingBar.png",
+  "size": 1976,
+  "guid": "6f2136018b67640449c7ff84a12b620d"
+ },
+ {
+  "path": "Textures/HardLevelBox.png",
+  "size": 1772,
+  "guid": "d0dbec96db47da045b35a36a9110c08e"
+ },
+ {
+  "path": "AdSDK(1)/Resources/侧边栏 (2).png",
+  "size": 1713,
+  "guid": "014834e5234427946856378c7063cd45"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Icon/Icon_Security.png",
+  "size": 1643,
+  "guid": "ec63a5261f4706849b1e56ee45cb4c26"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Icon/Icon_Compatibility.png",
+  "size": 1619,
+  "guid": "e402403a0e03bd74d8ba5247fbc1b7ab"
+ },
+ {
+  "path": "Textures/TabRankIcon.png",
+  "size": 1576,
+  "guid": "5a8e43179b101094da8fd815d5c22c12"
+ },
+ {
+  "path": "Plugins/Demigiant/DOTween/Editor/Imgs/DOTweenIcon.png",
+  "size": 1565,
+  "guid": "8da095e39e9b4df488dfd436f81116d6"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Button/Off_Button.png",
+  "size": 1563,
+  "guid": "be300c27d06febf4096ce69b9a9ab093"
+ },
+ {
+  "path": "Textures/CillectitionTitleBg.png",
+  "size": 1479,
+  "guid": "d17e161b065ed724182c86b9b11b843b"
+ },
+ {
+  "path": "AdSDK(1)/Resources/ui_button_blue.png",
+  "size": 1451,
+  "guid": "451aee6bb955cac47ac6c7b2f032a11b"
+ },
+ {
+  "path": "AdSDK(1)/Resources/ui_button_brown.png",
+  "size": 1412,
+  "guid": "b71a41b866f109f41a2fc34bdb7dfd27"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Header_Icon.png",
+  "size": 1390,
+  "guid": "576754af4a64b094e9945718b40ed102"
+ },
+ {
+  "path": "Textures/ProgressLoseLoading.png",
+  "size": 1334,
+  "guid": "4d9888b16f25445489d94535989eb97e"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Icon/Icon_Obfuscation.png",
+  "size": 1328,
+  "guid": "b03b58a093cb8af4ca5c4dd28cf2d18b"
+ },
+ {
+  "path": "Textures/LevelBox.png",
+  "size": 1328,
+  "guid": "e6e6955205171724ba6bcf770b522456"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Icon/Icon_Optional.png",
+  "size": 1270,
+  "guid": "1b44bef6bf68d73498411c2490271b29"
+ },
+ {
+  "path": "Textures/YellowLight1.png",
+  "size": 1236,
+  "guid": "4f049c490015eae418e7dc977b884bf9"
+ },
+ {
+  "path": "Textures/MoneyBox.png",
+  "size": 1204,
+  "guid": "89c1bbda49a8dd646b27daa086745f86"
+ },
+ {
+  "path": "Textures/YellowLight2.png",
+  "size": 1174,
+  "guid": "a04b39d97a606954994a23f8c01ed2e6"
+ },
+ {
+  "path": "Textures/PropsAddBtn.png",
+  "size": 1061,
+  "guid": "14fc354640f4f8f4baee91434b34cba3"
+ },
+ {
+  "path": "Textures/TipsBox1.png",
+  "size": 1036,
+  "guid": "a42cb3097bb637b4eb13b47e68203c81"
+ },
+ {
+  "path": "Textures/GoldBox.png",
+  "size": 998,
+  "guid": "3f2965612c8838c49aca837dc67b4b8d"
+ },
+ {
+  "path": "Textures/ShopBox.png",
+  "size": 952,
+  "guid": "c55df71caa212f247b8b1ba19f2d74d1"
+ },
+ {
+  "path": "Textures/TabShopIocn.png",
+  "size": 935,
+  "guid": "f7f523fa3d5d0b94abd32f92fc476f28"
+ },
+ {
+  "path": "Textures/StampExplanationLine.png",
+  "size": 906,
+  "guid": "34af5f29bc207f64fba30ca011a0982e"
+ },
+ {
+  "path": "Textures/ShopTitleBox.png",
+  "size": 878,
+  "guid": "e7254fd09b826cd40b2ca5b096c220c5"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Button/Foldout_Out.png",
+  "size": 778,
+  "guid": "1771d3bf0f5f7b544adcaa3a8187a441"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Button/Foldout_Out_Pro.png",
+  "size": 768,
+  "guid": "2acc86080e50a4c4fb214822fb3c78de"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Button/Foldout_In.png",
+  "size": 728,
+  "guid": "1c6fe518b5e14c44384b26572862ee84"
+ },
+ {
+  "path": "OPS/Obfuscator/Editor/Gui/Resources/Button/Foldout_In_Pro.png",
+  "size": 725,
+  "guid": "6943f5005adf7c346b8bcac39313efc3"
+ },
+ {
+  "path": "Textures/LeaderboardBox.png",
+  "size": 710,
+  "guid": "9a14d2b6de6f7a2409de1ea470f01edc"
+ },
+ {
+  "path": "Textures/Slider02_Frame.png",
+  "size": 643,
+  "guid": "299a90a20014649b08b2b908b2cd9f01"
+ },
+ {
+  "path": "Textures/LevelLoading2.png",
+  "size": 557,
+  "guid": "c44ef26bc619e0d438c9e9d398228871"
+ },
+ {
+  "path": "Textures/LevelLoading3.png",
+  "size": 455,
+  "guid": "537f935a8bd678c4d9777affa012fabf"
+ },
+ {
+  "path": "Plugins/Demigiant/DOTween/Editor/Imgs/DOTweenMiniIcon.png",
+  "size": 319,
+  "guid": "61521df2e071645488ba3d05e49289ae"
+ }
+]
