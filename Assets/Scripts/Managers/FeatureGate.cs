@@ -119,7 +119,7 @@ public class FeatureGate : MonoBehaviour
             Color.white, new Color(0.80f, 0.33f, 0.42f, 1f), 4f);
 
         // 副标题：深棕字 + 白色描边，浅色花田背景上同样清楚。
-        CreateLabel(prt, "Subtitle", "花礼小铺正在布置中", 36, new Vector2(0f, -40f), font,
+        CreateLabel(prt, "Subtitle", "棱光小铺正在布置中", 36, new Vector2(0f, -40f), font,
             new Color(0.36f, 0.22f, 0.20f, 1f), new Color(1f, 0.99f, 0.96f, 1f), 3f);
     }
 
@@ -222,7 +222,7 @@ public class FeatureGate : MonoBehaviour
         if (method == "RemoveAds" && (target is StoreLayer || target is StoreView || target is GameView))
             return true;
 
-        // 道具弹窗里的真实支付（金额牌 / 更多花币）；用花币换道具、看视频领取都保留
+        // 道具弹窗里的真实支付（金额牌 / 更多晶币）；用晶币换道具、看视频领取都保留
         if (target is BuyBoostView && (method == "BuyIAP" || method == "MoreCoins"))
             return true;
 

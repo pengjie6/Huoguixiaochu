@@ -60,7 +60,7 @@ public class LivesManager : MonoBehaviour
 
     public string LivesText { get { return HasInfiniteLives ? "∞" : lives.ToString(); } }
 
-    public string CustomFullLivesText = "新芽满圃";
+    public string CustomFullLivesText = "逐光消碎";
 
     public bool SimpleHourFormat = false;
 

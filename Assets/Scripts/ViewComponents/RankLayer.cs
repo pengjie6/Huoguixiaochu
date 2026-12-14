@@ -32,7 +32,7 @@ public class RankLayer : SliderNode
     public override void InitView()
     {
         myRankingTxt.text = "100+";
-        myUserNameTxt.text = "我的花艺榜";
+        myUserNameTxt.text = "我的晶辉榜";
         myScoreTxt.text = GameManager.Instance.currentStar.ToString();
     }
 

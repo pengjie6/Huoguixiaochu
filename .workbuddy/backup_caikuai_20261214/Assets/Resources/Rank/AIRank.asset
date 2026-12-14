@@ -1,0 +1,3615 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8fe59be9126e4c23a5fed6d91417031, type: 3}
+  m_Name: AIRank
+  m_EditorClassIdentifier: 
+  rankDataList:
+  - rankID: 1
+    userName: "\u4e91\u5703\u5c0f\u82bd"
+    score: 99903
+  - rankID: 2
+    userName: "\u5ae9\u82bd\u56e2\u5b50"
+    score: 98738
+  - rankID: 3
+    userName: "\u9752\u82d7\u56ed\u4e01"
+    score: 98700
+  - rankID: 4
+    userName: "\u6668\u96fe\u82b1\u5320"
+    score: 98674
+  - rankID: 5
+    userName: "\u9676\u76c6\u5c0f\u7b51"
+    score: 98523
+  - rankID: 6
+    userName: "\u65b0\u82bd\u6735\u6735"
+    score: 98387
+  - rankID: 7
+    userName: "\u4e91\u7aef\u82b1\u5703"
+    score: 98126
+  - rankID: 8
+    userName: "\u9732\u6c34\u82d7\u82d7"
+    score: 98081
+  - rankID: 9
+    userName: "\u8584\u8377\u5c0f\u5703"
+    score: 97951
+  - rankID: 10
+    userName: "\u6728\u67b6\u56ed\u4e01"
+    score: 97931
+  - rankID: 11
+    userName: "\u9752\u852c\u5b9d\u5b9d"
+    score: 97575
+  - rankID: 12
+    userName: "\u82b1\u76c6\u5c0f\u9e7f"
+    score: 96607
+  - rankID: 13
+    userName: "\u82bd\u82bd\u65c5\u4eba"
+    score: 96534
+  - rankID: 14
+    userName: "\u8568\u53f6\u7cbe\u7075"
+    score: 96463
+  - rankID: 15
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b"
+    score: 95762
+  - rankID: 16
+    userName: "\u4e91\u6735\u82b1\u7ae5"
+    score: 95444
+  - rankID: 17
+    userName: "\u79cd\u690d\u5c0f\u8702"
+    score: 94905
+  - rankID: 18
+    userName: "\u5ae9\u53f6\u557e\u557e"
+    score: 94415
+  - rankID: 19
+    userName: "\u6668\u5149\u65b0\u82d7"
+    score: 94180
+  - rankID: 20
+    userName: "\u9676\u571f\u5c0f\u5320"
+    score: 93702
+  - rankID: 21
+    userName: "\u9752\u85e4\u8513\u8513"
+    score: 93689
+  - rankID: 22
+    userName: "\u82b1\u67b6\u677e\u9f20"
+    score: 93465
+  - rankID: 23
+    userName: "\u82d7\u5703\u6696\u6696"
+    score: 92598
+  - rankID: 24
+    userName: "\u8f7b\u79cd\u5c0f\u67da"
+    score: 92521
+  - rankID: 25
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0031"
+    score: 92222
+  - rankID: 26
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0031"
+    score: 91709
+  - rankID: 27
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0031"
+    score: 91692
+  - rankID: 28
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0031"
+    score: 91454
+  - rankID: 29
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0031"
+    score: 91441
+  - rankID: 30
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0031"
+    score: 91241
+  - rankID: 31
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0031"
+    score: 89564
+  - rankID: 32
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0031"
+    score: 89334
+  - rankID: 33
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0031"
+    score: 89073
+  - rankID: 34
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0031"
+    score: 88819
+  - rankID: 35
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0031"
+    score: 88524
+  - rankID: 36
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0031"
+    score: 88236
+  - rankID: 37
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0031"
+    score: 88222
+  - rankID: 38
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0031"
+    score: 88055
+  - rankID: 39
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0031"
+    score: 87690
+  - rankID: 40
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0031"
+    score: 86723
+  - rankID: 41
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0031"
+    score: 86099
+  - rankID: 42
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0031"
+    score: 84738
+  - rankID: 43
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0031"
+    score: 84306
+  - rankID: 44
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0031"
+    score: 83013
+  - rankID: 45
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0031"
+    score: 82487
+  - rankID: 46
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0031"
+    score: 82088
+  - rankID: 47
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0031"
+    score: 81864
+  - rankID: 48
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0031"
+    score: 80921
+  - rankID: 49
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0032"
+    score: 80850
+  - rankID: 50
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0032"
+    score: 79821
+  - rankID: 51
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0032"
+    score: 79253
+  - rankID: 52
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0032"
+    score: 79248
+  - rankID: 53
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0032"
+    score: 78769
+  - rankID: 54
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0032"
+    score: 78738
+  - rankID: 55
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0032"
+    score: 78039
+  - rankID: 56
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0032"
+    score: 77749
+  - rankID: 57
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0032"
+    score: 76526
+  - rankID: 58
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0032"
+    score: 75924
+  - rankID: 59
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0032"
+    score: 75409
+  - rankID: 60
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0032"
+    score: 75311
+  - rankID: 61
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0032"
+    score: 74441
+  - rankID: 62
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0032"
+    score: 74359
+  - rankID: 63
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0032"
+    score: 74220
+  - rankID: 64
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0032"
+    score: 74169
+  - rankID: 65
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0032"
+    score: 74105
+  - rankID: 66
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0032"
+    score: 73411
+  - rankID: 67
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0032"
+    score: 73156
+  - rankID: 68
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0032"
+    score: 72919
+  - rankID: 69
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0032"
+    score: 72631
+  - rankID: 70
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0032"
+    score: 72111
+  - rankID: 71
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0032"
+    score: 72011
+  - rankID: 72
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0032"
+    score: 71324
+  - rankID: 73
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0033"
+    score: 71244
+  - rankID: 74
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0033"
+    score: 70981
+  - rankID: 75
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0033"
+    score: 70668
+  - rankID: 76
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0033"
+    score: 70043
+  - rankID: 77
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0033"
+    score: 69432
+  - rankID: 78
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0033"
+    score: 69343
+  - rankID: 79
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0033"
+    score: 69271
+  - rankID: 80
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0033"
+    score: 68944
+  - rankID: 81
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0033"
+    score: 68652
+  - rankID: 82
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0033"
+    score: 68144
+  - rankID: 83
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0033"
+    score: 68099
+  - rankID: 84
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0033"
+    score: 67721
+  - rankID: 85
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0033"
+    score: 67422
+  - rankID: 86
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0033"
+    score: 66707
+  - rankID: 87
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0033"
+    score: 66681
+  - rankID: 88
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0033"
+    score: 66663
+  - rankID: 89
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0033"
+    score: 66537
+  - rankID: 90
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0033"
+    score: 65799
+  - rankID: 91
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0033"
+    score: 65679
+  - rankID: 92
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0033"
+    score: 65469
+  - rankID: 93
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0033"
+    score: 64849
+  - rankID: 94
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0033"
+    score: 63093
+  - rankID: 95
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0033"
+    score: 62961
+  - rankID: 96
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0033"
+    score: 62559
+  - rankID: 97
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0034"
+    score: 62101
+  - rankID: 98
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0034"
+    score: 61404
+  - rankID: 99
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0034"
+    score: 60704
+  - rankID: 100
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0034"
+    score: 59944
+  - rankID: 101
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0034"
+    score: 59832
+  - rankID: 102
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0034"
+    score: 59804
+  - rankID: 103
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0034"
+    score: 59490
+  - rankID: 104
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0034"
+    score: 59426
+  - rankID: 105
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0034"
+    score: 59319
+  - rankID: 106
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0034"
+    score: 59257
+  - rankID: 107
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0034"
+    score: 59224
+  - rankID: 108
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0034"
+    score: 59154
+  - rankID: 109
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0034"
+    score: 58580
+  - rankID: 110
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0034"
+    score: 58533
+  - rankID: 111
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0034"
+    score: 58469
+  - rankID: 112
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0034"
+    score: 58450
+  - rankID: 113
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0034"
+    score: 58404
+  - rankID: 114
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0034"
+    score: 58399
+  - rankID: 115
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0034"
+    score: 58334
+  - rankID: 116
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0034"
+    score: 58331
+  - rankID: 117
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0034"
+    score: 58279
+  - rankID: 118
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0034"
+    score: 58264
+  - rankID: 119
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0034"
+    score: 58128
+  - rankID: 120
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0034"
+    score: 58067
+  - rankID: 121
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0035"
+    score: 57734
+  - rankID: 122
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0035"
+    score: 57705
+  - rankID: 123
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0035"
+    score: 57461
+  - rankID: 124
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0035"
+    score: 57371
+  - rankID: 125
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0035"
+    score: 57313
+  - rankID: 126
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0035"
+    score: 57269
+  - rankID: 127
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0035"
+    score: 57230
+  - rankID: 128
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0035"
+    score: 57176
+  - rankID: 129
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0035"
+    score: 57142
+  - rankID: 130
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0035"
+    score: 57135
+  - rankID: 131
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0035"
+    score: 56830
+  - rankID: 132
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0035"
+    score: 56679
+  - rankID: 133
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0035"
+    score: 56582
+  - rankID: 134
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0035"
+    score: 56523
+  - rankID: 135
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0035"
+    score: 56458
+  - rankID: 136
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0035"
+    score: 56313
+  - rankID: 137
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0035"
+    score: 56131
+  - rankID: 138
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0035"
+    score: 56057
+  - rankID: 139
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0035"
+    score: 56039
+  - rankID: 140
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0035"
+    score: 55967
+  - rankID: 141
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0035"
+    score: 55919
+  - rankID: 142
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0035"
+    score: 55896
+  - rankID: 143
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0035"
+    score: 55890
+  - rankID: 144
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0035"
+    score: 55855
+  - rankID: 145
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0036"
+    score: 55792
+  - rankID: 146
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0036"
+    score: 55612
+  - rankID: 147
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0036"
+    score: 55558
+  - rankID: 148
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0036"
+    score: 55501
+  - rankID: 149
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0036"
+    score: 55231
+  - rankID: 150
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0036"
+    score: 55204
+  - rankID: 151
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0036"
+    score: 55168
+  - rankID: 152
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0036"
+    score: 54906
+  - rankID: 153
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0036"
+    score: 54806
+  - rankID: 154
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0036"
+    score: 54400
+  - rankID: 155
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0036"
+    score: 54370
+  - rankID: 156
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0036"
+    score: 54366
+  - rankID: 157
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0036"
+    score: 54219
+  - rankID: 158
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0036"
+    score: 54216
+  - rankID: 159
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0036"
+    score: 54208
+  - rankID: 160
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0036"
+    score: 54142
+  - rankID: 161
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0036"
+    score: 54038
+  - rankID: 162
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0036"
+    score: 53969
+  - rankID: 163
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0036"
+    score: 53875
+  - rankID: 164
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0036"
+    score: 53850
+  - rankID: 165
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0036"
+    score: 53816
+  - rankID: 166
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0036"
+    score: 53600
+  - rankID: 167
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0036"
+    score: 53443
+  - rankID: 168
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0036"
+    score: 53251
+  - rankID: 169
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0037"
+    score: 53228
+  - rankID: 170
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0037"
+    score: 53207
+  - rankID: 171
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0037"
+    score: 52986
+  - rankID: 172
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0037"
+    score: 52853
+  - rankID: 173
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0037"
+    score: 52842
+  - rankID: 174
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0037"
+    score: 52826
+  - rankID: 175
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0037"
+    score: 52815
+  - rankID: 176
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0037"
+    score: 52692
+  - rankID: 177
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0037"
+    score: 52251
+  - rankID: 178
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0037"
+    score: 52227
+  - rankID: 179
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0037"
+    score: 51904
+  - rankID: 180
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0037"
+    score: 51868
+  - rankID: 181
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0037"
+    score: 51700
+  - rankID: 182
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0037"
+    score: 51554
+  - rankID: 183
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0037"
+    score: 51488
+  - rankID: 184
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0037"
+    score: 51165
+  - rankID: 185
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0037"
+    score: 51150
+  - rankID: 186
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0037"
+    score: 51130
+  - rankID: 187
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0037"
+    score: 51126
+  - rankID: 188
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0037"
+    score: 51048
+  - rankID: 189
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0037"
+    score: 51010
+  - rankID: 190
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0037"
+    score: 50985
+  - rankID: 191
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0037"
+    score: 50981
+  - rankID: 192
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0037"
+    score: 50870
+  - rankID: 193
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0038"
+    score: 50835
+  - rankID: 194
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0038"
+    score: 50790
+  - rankID: 195
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0038"
+    score: 50703
+  - rankID: 196
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0038"
+    score: 50576
+  - rankID: 197
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0038"
+    score: 50498
+  - rankID: 198
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0038"
+    score: 50360
+  - rankID: 199
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0038"
+    score: 50013
+  - rankID: 200
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0038"
+    score: 49317
+  - rankID: 201
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0038"
+    score: 49233
+  - rankID: 202
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0038"
+    score: 48963
+  - rankID: 203
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0038"
+    score: 48765
+  - rankID: 204
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0038"
+    score: 48724
+  - rankID: 205
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0038"
+    score: 48723
+  - rankID: 206
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0038"
+    score: 48721
+  - rankID: 207
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0038"
+    score: 48701
+  - rankID: 208
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0038"
+    score: 48603
+  - rankID: 209
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0038"
+    score: 48462
+  - rankID: 210
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0038"
+    score: 48184
+  - rankID: 211
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0038"
+    score: 48143
+  - rankID: 212
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0038"
+    score: 48123
+  - rankID: 213
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0038"
+    score: 47865
+  - rankID: 214
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0038"
+    score: 47824
+  - rankID: 215
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0038"
+    score: 47682
+  - rankID: 216
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0038"
+    score: 47645
+  - rankID: 217
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0030\u0039"
+    score: 47449
+  - rankID: 218
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0030\u0039"
+    score: 47336
+  - rankID: 219
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0030\u0039"
+    score: 47218
+  - rankID: 220
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0030\u0039"
+    score: 47204
+  - rankID: 221
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0030\u0039"
+    score: 47111
+  - rankID: 222
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0030\u0039"
+    score: 46978
+  - rankID: 223
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0030\u0039"
+    score: 46937
+  - rankID: 224
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0030\u0039"
+    score: 46903
+  - rankID: 225
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0030\u0039"
+    score: 46875
+  - rankID: 226
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0030\u0039"
+    score: 46778
+  - rankID: 227
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0030\u0039"
+    score: 46653
+  - rankID: 228
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0030\u0039"
+    score: 46605
+  - rankID: 229
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0030\u0039"
+    score: 46414
+  - rankID: 230
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0030\u0039"
+    score: 46287
+  - rankID: 231
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0030\u0039"
+    score: 46137
+  - rankID: 232
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0030\u0039"
+    score: 45931
+  - rankID: 233
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0030\u0039"
+    score: 45840
+  - rankID: 234
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0030\u0039"
+    score: 45826
+  - rankID: 235
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0030\u0039"
+    score: 45474
+  - rankID: 236
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0030\u0039"
+    score: 45439
+  - rankID: 237
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0030\u0039"
+    score: 45351
+  - rankID: 238
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0030\u0039"
+    score: 45319
+  - rankID: 239
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0030\u0039"
+    score: 45231
+  - rankID: 240
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0030\u0039"
+    score: 45155
+  - rankID: 241
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0030"
+    score: 45018
+  - rankID: 242
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0030"
+    score: 44994
+  - rankID: 243
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0030"
+    score: 44825
+  - rankID: 244
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0030"
+    score: 44796
+  - rankID: 245
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0030"
+    score: 44703
+  - rankID: 246
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0030"
+    score: 44690
+  - rankID: 247
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0030"
+    score: 44624
+  - rankID: 248
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0030"
+    score: 44618
+  - rankID: 249
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0030"
+    score: 44599
+  - rankID: 250
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0030"
+    score: 44426
+  - rankID: 251
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0030"
+    score: 44401
+  - rankID: 252
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0030"
+    score: 44328
+  - rankID: 253
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0030"
+    score: 44113
+  - rankID: 254
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0030"
+    score: 44099
+  - rankID: 255
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0030"
+    score: 43959
+  - rankID: 256
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0030"
+    score: 43878
+  - rankID: 257
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0030"
+    score: 43860
+  - rankID: 258
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0030"
+    score: 43431
+  - rankID: 259
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0030"
+    score: 43382
+  - rankID: 260
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0030"
+    score: 43328
+  - rankID: 261
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0030"
+    score: 43321
+  - rankID: 262
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0030"
+    score: 43227
+  - rankID: 263
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0030"
+    score: 43211
+  - rankID: 264
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0030"
+    score: 43200
+  - rankID: 265
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0031"
+    score: 43086
+  - rankID: 266
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0031"
+    score: 43068
+  - rankID: 267
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0031"
+    score: 43020
+  - rankID: 268
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0031"
+    score: 43018
+  - rankID: 269
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0031"
+    score: 42823
+  - rankID: 270
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0031"
+    score: 42799
+  - rankID: 271
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0031"
+    score: 42786
+  - rankID: 272
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0031"
+    score: 42706
+  - rankID: 273
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0031"
+    score: 42650
+  - rankID: 274
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0031"
+    score: 42479
+  - rankID: 275
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0031"
+    score: 42356
+  - rankID: 276
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0031"
+    score: 42178
+  - rankID: 277
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0031"
+    score: 41946
+  - rankID: 278
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0031"
+    score: 41838
+  - rankID: 279
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0031"
+    score: 41836
+  - rankID: 280
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0031"
+    score: 41189
+  - rankID: 281
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0031"
+    score: 41148
+  - rankID: 282
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0031"
+    score: 41003
+  - rankID: 283
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0031"
+    score: 41002
+  - rankID: 284
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0031"
+    score: 40947
+  - rankID: 285
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0031"
+    score: 40853
+  - rankID: 286
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0031"
+    score: 40844
+  - rankID: 287
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0031"
+    score: 40736
+  - rankID: 288
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0031"
+    score: 40720
+  - rankID: 289
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0032"
+    score: 40698
+  - rankID: 290
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0032"
+    score: 40522
+  - rankID: 291
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0032"
+    score: 40521
+  - rankID: 292
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0032"
+    score: 40379
+  - rankID: 293
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0032"
+    score: 40313
+  - rankID: 294
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0032"
+    score: 40308
+  - rankID: 295
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0032"
+    score: 40307
+  - rankID: 296
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0032"
+    score: 40287
+  - rankID: 297
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0032"
+    score: 40257
+  - rankID: 298
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0032"
+    score: 40219
+  - rankID: 299
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0032"
+    score: 40100
+  - rankID: 300
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0032"
+    score: 39933
+  - rankID: 301
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0032"
+    score: 39902
+  - rankID: 302
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0032"
+    score: 39833
+  - rankID: 303
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0032"
+    score: 39808
+  - rankID: 304
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0032"
+    score: 39783
+  - rankID: 305
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0032"
+    score: 39766
+  - rankID: 306
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0032"
+    score: 39720
+  - rankID: 307
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0032"
+    score: 39630
+  - rankID: 308
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0032"
+    score: 39612
+  - rankID: 309
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0032"
+    score: 39536
+  - rankID: 310
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0032"
+    score: 39520
+  - rankID: 311
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0032"
+    score: 39518
+  - rankID: 312
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0032"
+    score: 39464
+  - rankID: 313
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0033"
+    score: 39332
+  - rankID: 314
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0033"
+    score: 39295
+  - rankID: 315
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0033"
+    score: 39288
+  - rankID: 316
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0033"
+    score: 39253
+  - rankID: 317
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0033"
+    score: 39105
+  - rankID: 318
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0033"
+    score: 39099
+  - rankID: 319
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0033"
+    score: 39069
+  - rankID: 320
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0033"
+    score: 39033
+  - rankID: 321
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0033"
+    score: 38984
+  - rankID: 322
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0033"
+    score: 38951
+  - rankID: 323
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0033"
+    score: 38948
+  - rankID: 324
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0033"
+    score: 38912
+  - rankID: 325
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0033"
+    score: 38874
+  - rankID: 326
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0033"
+    score: 38852
+  - rankID: 327
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0033"
+    score: 38735
+  - rankID: 328
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0033"
+    score: 38735
+  - rankID: 329
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0033"
+    score: 38707
+  - rankID: 330
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0033"
+    score: 38705
+  - rankID: 331
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0033"
+    score: 38600
+  - rankID: 332
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0033"
+    score: 38538
+  - rankID: 333
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0033"
+    score: 38503
+  - rankID: 334
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0033"
+    score: 38464
+  - rankID: 335
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0033"
+    score: 38427
+  - rankID: 336
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0033"
+    score: 38427
+  - rankID: 337
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0034"
+    score: 38381
+  - rankID: 338
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0034"
+    score: 38368
+  - rankID: 339
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0034"
+    score: 38367
+  - rankID: 340
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0034"
+    score: 38327
+  - rankID: 341
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0034"
+    score: 38327
+  - rankID: 342
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0034"
+    score: 38246
+  - rankID: 343
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0034"
+    score: 38193
+  - rankID: 344
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0034"
+    score: 38189
+  - rankID: 345
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0034"
+    score: 38091
+  - rankID: 346
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0034"
+    score: 38031
+  - rankID: 347
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0034"
+    score: 37955
+  - rankID: 348
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0034"
+    score: 37838
+  - rankID: 349
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0034"
+    score: 37809
+  - rankID: 350
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0034"
+    score: 37776
+  - rankID: 351
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0034"
+    score: 37739
+  - rankID: 352
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0034"
+    score: 37606
+  - rankID: 353
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0034"
+    score: 37583
+  - rankID: 354
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0034"
+    score: 37567
+  - rankID: 355
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0034"
+    score: 37551
+  - rankID: 356
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0034"
+    score: 37512
+  - rankID: 357
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0034"
+    score: 37500
+  - rankID: 358
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0034"
+    score: 37494
+  - rankID: 359
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0034"
+    score: 37384
+  - rankID: 360
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0034"
+    score: 37340
+  - rankID: 361
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0035"
+    score: 37306
+  - rankID: 362
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0035"
+    score: 37284
+  - rankID: 363
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0035"
+    score: 37210
+  - rankID: 364
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0035"
+    score: 37149
+  - rankID: 365
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0035"
+    score: 37147
+  - rankID: 366
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0035"
+    score: 37074
+  - rankID: 367
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0035"
+    score: 37000
+  - rankID: 368
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0035"
+    score: 36989
+  - rankID: 369
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0035"
+    score: 36877
+  - rankID: 370
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0035"
+    score: 36739
+  - rankID: 371
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0035"
+    score: 36731
+  - rankID: 372
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0035"
+    score: 36628
+  - rankID: 373
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0035"
+    score: 36609
+  - rankID: 374
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0035"
+    score: 36605
+  - rankID: 375
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0035"
+    score: 36512
+  - rankID: 376
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0035"
+    score: 36463
+  - rankID: 377
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0035"
+    score: 36441
+  - rankID: 378
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0035"
+    score: 36425
+  - rankID: 379
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0035"
+    score: 36420
+  - rankID: 380
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0035"
+    score: 36419
+  - rankID: 381
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0035"
+    score: 36412
+  - rankID: 382
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0035"
+    score: 36339
+  - rankID: 383
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0035"
+    score: 36303
+  - rankID: 384
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0035"
+    score: 36273
+  - rankID: 385
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0036"
+    score: 36269
+  - rankID: 386
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0036"
+    score: 36020
+  - rankID: 387
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0036"
+    score: 35982
+  - rankID: 388
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0036"
+    score: 35959
+  - rankID: 389
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0036"
+    score: 35604
+  - rankID: 390
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0036"
+    score: 35505
+  - rankID: 391
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0036"
+    score: 35449
+  - rankID: 392
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0036"
+    score: 35406
+  - rankID: 393
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0036"
+    score: 35396
+  - rankID: 394
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0036"
+    score: 35392
+  - rankID: 395
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0036"
+    score: 35364
+  - rankID: 396
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0036"
+    score: 35285
+  - rankID: 397
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0036"
+    score: 35261
+  - rankID: 398
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0036"
+    score: 35243
+  - rankID: 399
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0036"
+    score: 35174
+  - rankID: 400
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0036"
+    score: 34923
+  - rankID: 401
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0036"
+    score: 34916
+  - rankID: 402
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0036"
+    score: 34880
+  - rankID: 403
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0036"
+    score: 34874
+  - rankID: 404
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0036"
+    score: 34851
+  - rankID: 405
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0036"
+    score: 34765
+  - rankID: 406
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0036"
+    score: 34687
+  - rankID: 407
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0036"
+    score: 34614
+  - rankID: 408
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0036"
+    score: 34608
+  - rankID: 409
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0037"
+    score: 34536
+  - rankID: 410
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0037"
+    score: 34411
+  - rankID: 411
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0037"
+    score: 34397
+  - rankID: 412
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0037"
+    score: 34386
+  - rankID: 413
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0037"
+    score: 34370
+  - rankID: 414
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0037"
+    score: 34351
+  - rankID: 415
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0037"
+    score: 34298
+  - rankID: 416
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0037"
+    score: 34219
+  - rankID: 417
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0037"
+    score: 34186
+  - rankID: 418
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0037"
+    score: 34182
+  - rankID: 419
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0037"
+    score: 34116
+  - rankID: 420
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0037"
+    score: 34050
+  - rankID: 421
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0037"
+    score: 33999
+  - rankID: 422
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0037"
+    score: 33897
+  - rankID: 423
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0037"
+    score: 33896
+  - rankID: 424
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0037"
+    score: 33860
+  - rankID: 425
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0037"
+    score: 33811
+  - rankID: 426
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0037"
+    score: 33783
+  - rankID: 427
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0037"
+    score: 33771
+  - rankID: 428
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0037"
+    score: 33769
+  - rankID: 429
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0037"
+    score: 33692
+  - rankID: 430
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0037"
+    score: 33661
+  - rankID: 431
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0037"
+    score: 33657
+  - rankID: 432
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0037"
+    score: 33645
+  - rankID: 433
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0038"
+    score: 33619
+  - rankID: 434
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0038"
+    score: 33524
+  - rankID: 435
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0038"
+    score: 33375
+  - rankID: 436
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0038"
+    score: 33182
+  - rankID: 437
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0038"
+    score: 33170
+  - rankID: 438
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0038"
+    score: 33113
+  - rankID: 439
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0038"
+    score: 33002
+  - rankID: 440
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0038"
+    score: 32894
+  - rankID: 441
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0038"
+    score: 32888
+  - rankID: 442
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0038"
+    score: 32810
+  - rankID: 443
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0038"
+    score: 32802
+  - rankID: 444
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0038"
+    score: 32746
+  - rankID: 445
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0038"
+    score: 32664
+  - rankID: 446
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0038"
+    score: 32645
+  - rankID: 447
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0038"
+    score: 32396
+  - rankID: 448
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0038"
+    score: 32393
+  - rankID: 449
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0038"
+    score: 32371
+  - rankID: 450
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0038"
+    score: 32351
+  - rankID: 451
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0038"
+    score: 32328
+  - rankID: 452
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0038"
+    score: 32299
+  - rankID: 453
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0038"
+    score: 32258
+  - rankID: 454
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0038"
+    score: 32257
+  - rankID: 455
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0038"
+    score: 32223
+  - rankID: 456
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0038"
+    score: 32159
+  - rankID: 457
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0031\u0039"
+    score: 32133
+  - rankID: 458
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0031\u0039"
+    score: 32028
+  - rankID: 459
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0031\u0039"
+    score: 31982
+  - rankID: 460
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0031\u0039"
+    score: 31912
+  - rankID: 461
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0031\u0039"
+    score: 31900
+  - rankID: 462
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0031\u0039"
+    score: 31881
+  - rankID: 463
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0031\u0039"
+    score: 31734
+  - rankID: 464
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0031\u0039"
+    score: 31617
+  - rankID: 465
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0031\u0039"
+    score: 31594
+  - rankID: 466
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0031\u0039"
+    score: 31535
+  - rankID: 467
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0031\u0039"
+    score: 31526
+  - rankID: 468
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0031\u0039"
+    score: 31512
+  - rankID: 469
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0031\u0039"
+    score: 31505
+  - rankID: 470
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0031\u0039"
+    score: 31493
+  - rankID: 471
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0031\u0039"
+    score: 31461
+  - rankID: 472
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0031\u0039"
+    score: 31446
+  - rankID: 473
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0031\u0039"
+    score: 31387
+  - rankID: 474
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0031\u0039"
+    score: 31358
+  - rankID: 475
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0031\u0039"
+    score: 31344
+  - rankID: 476
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0031\u0039"
+    score: 31308
+  - rankID: 477
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0031\u0039"
+    score: 31235
+  - rankID: 478
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0031\u0039"
+    score: 31099
+  - rankID: 479
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0031\u0039"
+    score: 31069
+  - rankID: 480
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0031\u0039"
+    score: 31051
+  - rankID: 481
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0030"
+    score: 30907
+  - rankID: 482
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0030"
+    score: 30837
+  - rankID: 483
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0030"
+    score: 30824
+  - rankID: 484
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0030"
+    score: 30796
+  - rankID: 485
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0030"
+    score: 30776
+  - rankID: 486
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0030"
+    score: 30750
+  - rankID: 487
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0030"
+    score: 30506
+  - rankID: 488
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0030"
+    score: 30490
+  - rankID: 489
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0030"
+    score: 30443
+  - rankID: 490
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0030"
+    score: 30438
+  - rankID: 491
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0030"
+    score: 30344
+  - rankID: 492
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0030"
+    score: 30306
+  - rankID: 493
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0030"
+    score: 30275
+  - rankID: 494
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0030"
+    score: 30253
+  - rankID: 495
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0030"
+    score: 30239
+  - rankID: 496
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0030"
+    score: 30201
+  - rankID: 497
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0030"
+    score: 30201
+  - rankID: 498
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0030"
+    score: 30050
+  - rankID: 499
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0030"
+    score: 30008
+  - rankID: 500
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0030"
+    score: 29983
+  - rankID: 501
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0030"
+    score: 29959
+  - rankID: 502
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0030"
+    score: 29919
+  - rankID: 503
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0030"
+    score: 29888
+  - rankID: 504
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0030"
+    score: 29860
+  - rankID: 505
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0031"
+    score: 29835
+  - rankID: 506
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0031"
+    score: 29821
+  - rankID: 507
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0031"
+    score: 29772
+  - rankID: 508
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0031"
+    score: 29709
+  - rankID: 509
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0031"
+    score: 29686
+  - rankID: 510
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0031"
+    score: 29685
+  - rankID: 511
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0031"
+    score: 29655
+  - rankID: 512
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0031"
+    score: 29639
+  - rankID: 513
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0031"
+    score: 29581
+  - rankID: 514
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0031"
+    score: 29497
+  - rankID: 515
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0031"
+    score: 29415
+  - rankID: 516
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0031"
+    score: 29406
+  - rankID: 517
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0031"
+    score: 29394
+  - rankID: 518
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0031"
+    score: 29389
+  - rankID: 519
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0031"
+    score: 29380
+  - rankID: 520
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0031"
+    score: 29371
+  - rankID: 521
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0031"
+    score: 29320
+  - rankID: 522
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0031"
+    score: 29273
+  - rankID: 523
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0031"
+    score: 29244
+  - rankID: 524
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0031"
+    score: 29170
+  - rankID: 525
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0031"
+    score: 29137
+  - rankID: 526
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0031"
+    score: 29078
+  - rankID: 527
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0031"
+    score: 28982
+  - rankID: 528
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0031"
+    score: 28972
+  - rankID: 529
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0032"
+    score: 28935
+  - rankID: 530
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0032"
+    score: 28729
+  - rankID: 531
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0032"
+    score: 28657
+  - rankID: 532
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0032"
+    score: 28589
+  - rankID: 533
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0032"
+    score: 28365
+  - rankID: 534
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0032"
+    score: 28359
+  - rankID: 535
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0032"
+    score: 28285
+  - rankID: 536
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0032"
+    score: 28216
+  - rankID: 537
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0032"
+    score: 28201
+  - rankID: 538
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0032"
+    score: 28130
+  - rankID: 539
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0032"
+    score: 28083
+  - rankID: 540
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0032"
+    score: 28004
+  - rankID: 541
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0032"
+    score: 27961
+  - rankID: 542
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0032"
+    score: 27895
+  - rankID: 543
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0032"
+    score: 27828
+  - rankID: 544
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0032"
+    score: 27700
+  - rankID: 545
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0032"
+    score: 27662
+  - rankID: 546
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0032"
+    score: 27639
+  - rankID: 547
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0032"
+    score: 27556
+  - rankID: 548
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0032"
+    score: 27520
+  - rankID: 549
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0032"
+    score: 27494
+  - rankID: 550
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0032"
+    score: 27492
+  - rankID: 551
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0032"
+    score: 27478
+  - rankID: 552
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0032"
+    score: 27437
+  - rankID: 553
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0033"
+    score: 27366
+  - rankID: 554
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0033"
+    score: 27290
+  - rankID: 555
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0033"
+    score: 27288
+  - rankID: 556
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0033"
+    score: 27231
+  - rankID: 557
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0033"
+    score: 27192
+  - rankID: 558
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0033"
+    score: 27117
+  - rankID: 559
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0033"
+    score: 27112
+  - rankID: 560
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0033"
+    score: 26946
+  - rankID: 561
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0033"
+    score: 26886
+  - rankID: 562
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0033"
+    score: 26883
+  - rankID: 563
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0033"
+    score: 26824
+  - rankID: 564
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0033"
+    score: 26792
+  - rankID: 565
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0033"
+    score: 26724
+  - rankID: 566
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0033"
+    score: 26710
+  - rankID: 567
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0033"
+    score: 26694
+  - rankID: 568
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0033"
+    score: 26637
+  - rankID: 569
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0033"
+    score: 26552
+  - rankID: 570
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0033"
+    score: 26468
+  - rankID: 571
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0033"
+    score: 26465
+  - rankID: 572
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0033"
+    score: 26438
+  - rankID: 573
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0033"
+    score: 26343
+  - rankID: 574
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0033"
+    score: 26323
+  - rankID: 575
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0033"
+    score: 26279
+  - rankID: 576
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0033"
+    score: 26218
+  - rankID: 577
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0034"
+    score: 26217
+  - rankID: 578
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0034"
+    score: 26211
+  - rankID: 579
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0034"
+    score: 26101
+  - rankID: 580
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0034"
+    score: 26054
+  - rankID: 581
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0034"
+    score: 25991
+  - rankID: 582
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0034"
+    score: 25988
+  - rankID: 583
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0034"
+    score: 25920
+  - rankID: 584
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0034"
+    score: 25919
+  - rankID: 585
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0034"
+    score: 25884
+  - rankID: 586
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0034"
+    score: 25871
+  - rankID: 587
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0034"
+    score: 25847
+  - rankID: 588
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0034"
+    score: 25800
+  - rankID: 589
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0034"
+    score: 25760
+  - rankID: 590
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0034"
+    score: 25705
+  - rankID: 591
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0034"
+    score: 25577
+  - rankID: 592
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0034"
+    score: 25538
+  - rankID: 593
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0034"
+    score: 25520
+  - rankID: 594
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0034"
+    score: 25438
+  - rankID: 595
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0034"
+    score: 25379
+  - rankID: 596
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0034"
+    score: 25377
+  - rankID: 597
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0034"
+    score: 25334
+  - rankID: 598
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0034"
+    score: 25082
+  - rankID: 599
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0034"
+    score: 25071
+  - rankID: 600
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0034"
+    score: 24987
+  - rankID: 601
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0035"
+    score: 24856
+  - rankID: 602
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0035"
+    score: 24773
+  - rankID: 603
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0035"
+    score: 24754
+  - rankID: 604
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0035"
+    score: 24700
+  - rankID: 605
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0035"
+    score: 24682
+  - rankID: 606
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0035"
+    score: 24439
+  - rankID: 607
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0035"
+    score: 24283
+  - rankID: 608
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0035"
+    score: 24196
+  - rankID: 609
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0035"
+    score: 24080
+  - rankID: 610
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0035"
+    score: 24028
+  - rankID: 611
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0035"
+    score: 23990
+  - rankID: 612
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0035"
+    score: 23945
+  - rankID: 613
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0035"
+    score: 23885
+  - rankID: 614
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0035"
+    score: 23818
+  - rankID: 615
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0035"
+    score: 23806
+  - rankID: 616
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0035"
+    score: 23742
+  - rankID: 617
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0035"
+    score: 23640
+  - rankID: 618
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0035"
+    score: 23607
+  - rankID: 619
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0035"
+    score: 23586
+  - rankID: 620
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0035"
+    score: 23551
+  - rankID: 621
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0035"
+    score: 23508
+  - rankID: 622
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0035"
+    score: 23482
+  - rankID: 623
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0035"
+    score: 23414
+  - rankID: 624
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0035"
+    score: 23336
+  - rankID: 625
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0036"
+    score: 23330
+  - rankID: 626
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0036"
+    score: 23301
+  - rankID: 627
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0036"
+    score: 23258
+  - rankID: 628
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0036"
+    score: 23238
+  - rankID: 629
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0036"
+    score: 23143
+  - rankID: 630
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0036"
+    score: 23140
+  - rankID: 631
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0036"
+    score: 22941
+  - rankID: 632
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0036"
+    score: 22940
+  - rankID: 633
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0036"
+    score: 22819
+  - rankID: 634
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0036"
+    score: 22778
+  - rankID: 635
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0036"
+    score: 22696
+  - rankID: 636
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0036"
+    score: 22617
+  - rankID: 637
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0036"
+    score: 22507
+  - rankID: 638
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0036"
+    score: 22503
+  - rankID: 639
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0036"
+    score: 22495
+  - rankID: 640
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0036"
+    score: 22485
+  - rankID: 641
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0036"
+    score: 22393
+  - rankID: 642
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0036"
+    score: 22392
+  - rankID: 643
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0036"
+    score: 22390
+  - rankID: 644
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0036"
+    score: 22363
+  - rankID: 645
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0036"
+    score: 22337
+  - rankID: 646
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0036"
+    score: 22322
+  - rankID: 647
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0036"
+    score: 22308
+  - rankID: 648
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0036"
+    score: 22279
+  - rankID: 649
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0037"
+    score: 22196
+  - rankID: 650
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0037"
+    score: 22188
+  - rankID: 651
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0037"
+    score: 22173
+  - rankID: 652
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0037"
+    score: 22172
+  - rankID: 653
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0037"
+    score: 22168
+  - rankID: 654
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0037"
+    score: 22156
+  - rankID: 655
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0037"
+    score: 22118
+  - rankID: 656
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0037"
+    score: 22108
+  - rankID: 657
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0037"
+    score: 22049
+  - rankID: 658
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0037"
+    score: 21903
+  - rankID: 659
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0037"
+    score: 21902
+  - rankID: 660
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0037"
+    score: 21876
+  - rankID: 661
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0037"
+    score: 21848
+  - rankID: 662
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0037"
+    score: 21779
+  - rankID: 663
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0037"
+    score: 21728
+  - rankID: 664
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0037"
+    score: 21695
+  - rankID: 665
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0037"
+    score: 21632
+  - rankID: 666
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0037"
+    score: 21625
+  - rankID: 667
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0037"
+    score: 21521
+  - rankID: 668
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0037"
+    score: 21491
+  - rankID: 669
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0037"
+    score: 21479
+  - rankID: 670
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0037"
+    score: 21456
+  - rankID: 671
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0037"
+    score: 21431
+  - rankID: 672
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0037"
+    score: 21385
+  - rankID: 673
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0038"
+    score: 21379
+  - rankID: 674
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0038"
+    score: 21377
+  - rankID: 675
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0038"
+    score: 21353
+  - rankID: 676
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0038"
+    score: 21324
+  - rankID: 677
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0038"
+    score: 21285
+  - rankID: 678
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0038"
+    score: 21257
+  - rankID: 679
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0038"
+    score: 21020
+  - rankID: 680
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0038"
+    score: 20804
+  - rankID: 681
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0038"
+    score: 20790
+  - rankID: 682
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0038"
+    score: 20772
+  - rankID: 683
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0038"
+    score: 20747
+  - rankID: 684
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0038"
+    score: 20738
+  - rankID: 685
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0038"
+    score: 20680
+  - rankID: 686
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0038"
+    score: 20595
+  - rankID: 687
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0038"
+    score: 20517
+  - rankID: 688
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0038"
+    score: 20506
+  - rankID: 689
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0038"
+    score: 20496
+  - rankID: 690
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0038"
+    score: 20469
+  - rankID: 691
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0038"
+    score: 20272
+  - rankID: 692
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0038"
+    score: 20245
+  - rankID: 693
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0038"
+    score: 20245
+  - rankID: 694
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0038"
+    score: 20220
+  - rankID: 695
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0038"
+    score: 20207
+  - rankID: 696
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0038"
+    score: 20187
+  - rankID: 697
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0032\u0039"
+    score: 20186
+  - rankID: 698
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0032\u0039"
+    score: 20165
+  - rankID: 699
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0032\u0039"
+    score: 20162
+  - rankID: 700
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0032\u0039"
+    score: 19935
+  - rankID: 701
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0032\u0039"
+    score: 19897
+  - rankID: 702
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0032\u0039"
+    score: 19886
+  - rankID: 703
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0032\u0039"
+    score: 19609
+  - rankID: 704
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0032\u0039"
+    score: 19519
+  - rankID: 705
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0032\u0039"
+    score: 19516
+  - rankID: 706
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0032\u0039"
+    score: 19496
+  - rankID: 707
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0032\u0039"
+    score: 19435
+  - rankID: 708
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0032\u0039"
+    score: 19369
+  - rankID: 709
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0032\u0039"
+    score: 19366
+  - rankID: 710
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0032\u0039"
+    score: 19257
+  - rankID: 711
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0032\u0039"
+    score: 19197
+  - rankID: 712
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0032\u0039"
+    score: 19188
+  - rankID: 713
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0032\u0039"
+    score: 19039
+  - rankID: 714
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0032\u0039"
+    score: 19035
+  - rankID: 715
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0032\u0039"
+    score: 19026
+  - rankID: 716
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0032\u0039"
+    score: 18999
+  - rankID: 717
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0032\u0039"
+    score: 18926
+  - rankID: 718
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0032\u0039"
+    score: 18908
+  - rankID: 719
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0032\u0039"
+    score: 18889
+  - rankID: 720
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0032\u0039"
+    score: 18848
+  - rankID: 721
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0030"
+    score: 18769
+  - rankID: 722
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0030"
+    score: 18766
+  - rankID: 723
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0030"
+    score: 18714
+  - rankID: 724
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0030"
+    score: 18711
+  - rankID: 725
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0030"
+    score: 18677
+  - rankID: 726
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0030"
+    score: 18571
+  - rankID: 727
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0030"
+    score: 18511
+  - rankID: 728
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0030"
+    score: 18486
+  - rankID: 729
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0030"
+    score: 18474
+  - rankID: 730
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0030"
+    score: 18390
+  - rankID: 731
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0030"
+    score: 18324
+  - rankID: 732
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0030"
+    score: 18229
+  - rankID: 733
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0030"
+    score: 18216
+  - rankID: 734
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0030"
+    score: 18206
+  - rankID: 735
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0030"
+    score: 18039
+  - rankID: 736
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0030"
+    score: 18016
+  - rankID: 737
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0030"
+    score: 17938
+  - rankID: 738
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0030"
+    score: 17924
+  - rankID: 739
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0030"
+    score: 17911
+  - rankID: 740
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0030"
+    score: 17849
+  - rankID: 741
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0030"
+    score: 17828
+  - rankID: 742
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0030"
+    score: 17822
+  - rankID: 743
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0030"
+    score: 17809
+  - rankID: 744
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0030"
+    score: 17792
+  - rankID: 745
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0031"
+    score: 17790
+  - rankID: 746
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0031"
+    score: 17680
+  - rankID: 747
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0031"
+    score: 17667
+  - rankID: 748
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0031"
+    score: 17607
+  - rankID: 749
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0031"
+    score: 17563
+  - rankID: 750
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0031"
+    score: 17527
+  - rankID: 751
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0031"
+    score: 17512
+  - rankID: 752
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0031"
+    score: 17481
+  - rankID: 753
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0031"
+    score: 17473
+  - rankID: 754
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0031"
+    score: 17243
+  - rankID: 755
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0031"
+    score: 17181
+  - rankID: 756
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0031"
+    score: 17174
+  - rankID: 757
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0031"
+    score: 17142
+  - rankID: 758
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0031"
+    score: 17109
+  - rankID: 759
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0031"
+    score: 17083
+  - rankID: 760
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0031"
+    score: 17058
+  - rankID: 761
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0031"
+    score: 17042
+  - rankID: 762
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0031"
+    score: 16898
+  - rankID: 763
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0031"
+    score: 16779
+  - rankID: 764
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0031"
+    score: 16718
+  - rankID: 765
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0031"
+    score: 16576
+  - rankID: 766
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0031"
+    score: 16507
+  - rankID: 767
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0031"
+    score: 16407
+  - rankID: 768
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0031"
+    score: 16333
+  - rankID: 769
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0032"
+    score: 16305
+  - rankID: 770
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0032"
+    score: 16228
+  - rankID: 771
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0032"
+    score: 16216
+  - rankID: 772
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0032"
+    score: 16157
+  - rankID: 773
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0032"
+    score: 16132
+  - rankID: 774
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0032"
+    score: 16077
+  - rankID: 775
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0032"
+    score: 16023
+  - rankID: 776
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0032"
+    score: 15978
+  - rankID: 777
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0032"
+    score: 15957
+  - rankID: 778
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0032"
+    score: 15956
+  - rankID: 779
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0032"
+    score: 15929
+  - rankID: 780
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0032"
+    score: 15881
+  - rankID: 781
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0032"
+    score: 15863
+  - rankID: 782
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0032"
+    score: 15859
+  - rankID: 783
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0032"
+    score: 15839
+  - rankID: 784
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0032"
+    score: 15836
+  - rankID: 785
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0032"
+    score: 15813
+  - rankID: 786
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0032"
+    score: 15810
+  - rankID: 787
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0032"
+    score: 15721
+  - rankID: 788
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0032"
+    score: 15711
+  - rankID: 789
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0032"
+    score: 15678
+  - rankID: 790
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0032"
+    score: 15647
+  - rankID: 791
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0032"
+    score: 15493
+  - rankID: 792
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0032"
+    score: 15470
+  - rankID: 793
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0033"
+    score: 15412
+  - rankID: 794
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0033"
+    score: 15401
+  - rankID: 795
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0033"
+    score: 15339
+  - rankID: 796
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0033"
+    score: 15137
+  - rankID: 797
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0033"
+    score: 15050
+  - rankID: 798
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0033"
+    score: 15031
+  - rankID: 799
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0033"
+    score: 15015
+  - rankID: 800
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0033"
+    score: 14479
+  - rankID: 801
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0033"
+    score: 14451
+  - rankID: 802
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0033"
+    score: 14449
+  - rankID: 803
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0033"
+    score: 14416
+  - rankID: 804
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0033"
+    score: 14348
+  - rankID: 805
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0033"
+    score: 14345
+  - rankID: 806
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0033"
+    score: 14333
+  - rankID: 807
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0033"
+    score: 14298
+  - rankID: 808
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0033"
+    score: 14141
+  - rankID: 809
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0033"
+    score: 14120
+  - rankID: 810
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0033"
+    score: 14102
+  - rankID: 811
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0033"
+    score: 14041
+  - rankID: 812
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0033"
+    score: 14034
+  - rankID: 813
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0033"
+    score: 14031
+  - rankID: 814
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0033"
+    score: 14011
+  - rankID: 815
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0033"
+    score: 13975
+  - rankID: 816
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0033"
+    score: 13944
+  - rankID: 817
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0034"
+    score: 13822
+  - rankID: 818
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0034"
+    score: 13815
+  - rankID: 819
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0034"
+    score: 13687
+  - rankID: 820
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0034"
+    score: 13681
+  - rankID: 821
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0034"
+    score: 13570
+  - rankID: 822
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0034"
+    score: 13570
+  - rankID: 823
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0034"
+    score: 13504
+  - rankID: 824
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0034"
+    score: 13496
+  - rankID: 825
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0034"
+    score: 13494
+  - rankID: 826
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0034"
+    score: 13481
+  - rankID: 827
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0034"
+    score: 13462
+  - rankID: 828
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0034"
+    score: 13324
+  - rankID: 829
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0034"
+    score: 13278
+  - rankID: 830
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0034"
+    score: 13277
+  - rankID: 831
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0034"
+    score: 13267
+  - rankID: 832
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0034"
+    score: 13256
+  - rankID: 833
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0034"
+    score: 13237
+  - rankID: 834
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0034"
+    score: 13081
+  - rankID: 835
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0034"
+    score: 12955
+  - rankID: 836
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0034"
+    score: 12952
+  - rankID: 837
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0034"
+    score: 12930
+  - rankID: 838
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0034"
+    score: 12930
+  - rankID: 839
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0034"
+    score: 12808
+  - rankID: 840
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0034"
+    score: 12799
+  - rankID: 841
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0035"
+    score: 12772
+  - rankID: 842
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0035"
+    score: 12762
+  - rankID: 843
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0035"
+    score: 12748
+  - rankID: 844
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0035"
+    score: 12735
+  - rankID: 845
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0035"
+    score: 12730
+  - rankID: 846
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0035"
+    score: 12676
+  - rankID: 847
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0035"
+    score: 12664
+  - rankID: 848
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0035"
+    score: 12627
+  - rankID: 849
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0035"
+    score: 12614
+  - rankID: 850
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0035"
+    score: 12597
+  - rankID: 851
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0035"
+    score: 12586
+  - rankID: 852
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0035"
+    score: 12585
+  - rankID: 853
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0035"
+    score: 12563
+  - rankID: 854
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0035"
+    score: 12539
+  - rankID: 855
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0035"
+    score: 12443
+  - rankID: 856
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0035"
+    score: 12335
+  - rankID: 857
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0035"
+    score: 12323
+  - rankID: 858
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0035"
+    score: 12296
+  - rankID: 859
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0035"
+    score: 12190
+  - rankID: 860
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0035"
+    score: 12173
+  - rankID: 861
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0035"
+    score: 12011
+  - rankID: 862
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0035"
+    score: 12001
+  - rankID: 863
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0035"
+    score: 11845
+  - rankID: 864
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0035"
+    score: 11769
+  - rankID: 865
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0036"
+    score: 11758
+  - rankID: 866
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0036"
+    score: 11687
+  - rankID: 867
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0036"
+    score: 11645
+  - rankID: 868
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0036"
+    score: 11643
+  - rankID: 869
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0036"
+    score: 11595
+  - rankID: 870
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0036"
+    score: 11579
+  - rankID: 871
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0036"
+    score: 11510
+  - rankID: 872
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0036"
+    score: 11510
+  - rankID: 873
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0036"
+    score: 11467
+  - rankID: 874
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0036"
+    score: 11354
+  - rankID: 875
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0036"
+    score: 11241
+  - rankID: 876
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0036"
+    score: 11150
+  - rankID: 877
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0036"
+    score: 11020
+  - rankID: 878
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0036"
+    score: 11003
+  - rankID: 879
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0036"
+    score: 10892
+  - rankID: 880
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0036"
+    score: 10880
+  - rankID: 881
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0036"
+    score: 10766
+  - rankID: 882
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0036"
+    score: 10749
+  - rankID: 883
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0036"
+    score: 10733
+  - rankID: 884
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0036"
+    score: 10730
+  - rankID: 885
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0036"
+    score: 10670
+  - rankID: 886
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0036"
+    score: 10669
+  - rankID: 887
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0036"
+    score: 10509
+  - rankID: 888
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0036"
+    score: 10478
+  - rankID: 889
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0037"
+    score: 10440
+  - rankID: 890
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0037"
+    score: 10407
+  - rankID: 891
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0037"
+    score: 10338
+  - rankID: 892
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0037"
+    score: 10107
+  - rankID: 893
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0037"
+    score: 10099
+  - rankID: 894
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0037"
+    score: 10097
+  - rankID: 895
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0037"
+    score: 10083
+  - rankID: 896
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0037"
+    score: 10077
+  - rankID: 897
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0037"
+    score: 10077
+  - rankID: 898
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0037"
+    score: 10024
+  - rankID: 899
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0037"
+    score: 9930
+  - rankID: 900
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0037"
+    score: 9913
+  - rankID: 901
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0037"
+    score: 9862
+  - rankID: 902
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0037"
+    score: 9835
+  - rankID: 903
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0037"
+    score: 9786
+  - rankID: 904
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0037"
+    score: 9766
+  - rankID: 905
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0037"
+    score: 9754
+  - rankID: 906
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0037"
+    score: 9725
+  - rankID: 907
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0037"
+    score: 9691
+  - rankID: 908
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0037"
+    score: 9688
+  - rankID: 909
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0037"
+    score: 9594
+  - rankID: 910
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0037"
+    score: 9575
+  - rankID: 911
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0037"
+    score: 9572
+  - rankID: 912
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0037"
+    score: 9556
+  - rankID: 913
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0038"
+    score: 9556
+  - rankID: 914
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0038"
+    score: 9548
+  - rankID: 915
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0038"
+    score: 9497
+  - rankID: 916
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0038"
+    score: 9447
+  - rankID: 917
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0038"
+    score: 9364
+  - rankID: 918
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0038"
+    score: 9311
+  - rankID: 919
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0038"
+    score: 9241
+  - rankID: 920
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0038"
+    score: 9207
+  - rankID: 921
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0038"
+    score: 9134
+  - rankID: 922
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0038"
+    score: 9090
+  - rankID: 923
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0038"
+    score: 8859
+  - rankID: 924
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0038"
+    score: 8694
+  - rankID: 925
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0038"
+    score: 8647
+  - rankID: 926
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0038"
+    score: 8524
+  - rankID: 927
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0038"
+    score: 8440
+  - rankID: 928
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0038"
+    score: 8314
+  - rankID: 929
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0038"
+    score: 8200
+  - rankID: 930
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0038"
+    score: 8163
+  - rankID: 931
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0038"
+    score: 8109
+  - rankID: 932
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0038"
+    score: 8078
+  - rankID: 933
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0038"
+    score: 8072
+  - rankID: 934
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0038"
+    score: 7991
+  - rankID: 935
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0038"
+    score: 7980
+  - rankID: 936
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0038"
+    score: 7947
+  - rankID: 937
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0033\u0039"
+    score: 7927
+  - rankID: 938
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0033\u0039"
+    score: 7919
+  - rankID: 939
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0033\u0039"
+    score: 7917
+  - rankID: 940
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0033\u0039"
+    score: 7880
+  - rankID: 941
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0033\u0039"
+    score: 7870
+  - rankID: 942
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0033\u0039"
+    score: 7865
+  - rankID: 943
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0033\u0039"
+    score: 7835
+  - rankID: 944
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0033\u0039"
+    score: 7833
+  - rankID: 945
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0033\u0039"
+    score: 7779
+  - rankID: 946
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0033\u0039"
+    score: 7748
+  - rankID: 947
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0033\u0039"
+    score: 7715
+  - rankID: 948
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0033\u0039"
+    score: 7687
+  - rankID: 949
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0033\u0039"
+    score: 7675
+  - rankID: 950
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0033\u0039"
+    score: 7656
+  - rankID: 951
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0033\u0039"
+    score: 7472
+  - rankID: 952
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0033\u0039"
+    score: 7442
+  - rankID: 953
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0033\u0039"
+    score: 7387
+  - rankID: 954
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0033\u0039"
+    score: 7368
+  - rankID: 955
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0033\u0039"
+    score: 7366
+  - rankID: 956
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0033\u0039"
+    score: 7282
+  - rankID: 957
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0033\u0039"
+    score: 7127
+  - rankID: 958
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0033\u0039"
+    score: 7124
+  - rankID: 959
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0033\u0039"
+    score: 6670
+  - rankID: 960
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0033\u0039"
+    score: 6503
+  - rankID: 961
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0030"
+    score: 6485
+  - rankID: 962
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0030"
+    score: 6411
+  - rankID: 963
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0030"
+    score: 6401
+  - rankID: 964
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0030"
+    score: 6390
+  - rankID: 965
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0030"
+    score: 6363
+  - rankID: 966
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0030"
+    score: 6343
+  - rankID: 967
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0030"
+    score: 6287
+  - rankID: 968
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0030"
+    score: 6274
+  - rankID: 969
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0030"
+    score: 6253
+  - rankID: 970
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0030"
+    score: 6179
+  - rankID: 971
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0030"
+    score: 6100
+  - rankID: 972
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0030"
+    score: 6075
+  - rankID: 973
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0030"
+    score: 6017
+  - rankID: 974
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0030"
+    score: 5944
+  - rankID: 975
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0030"
+    score: 5916
+  - rankID: 976
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0030"
+    score: 5912
+  - rankID: 977
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0030"
+    score: 5903
+  - rankID: 978
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0030"
+    score: 5898
+  - rankID: 979
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0030"
+    score: 5862
+  - rankID: 980
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0030"
+    score: 5740
+  - rankID: 981
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0030"
+    score: 5669
+  - rankID: 982
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0030"
+    score: 5650
+  - rankID: 983
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0030"
+    score: 5609
+  - rankID: 984
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0030"
+    score: 5603
+  - rankID: 985
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0031"
+    score: 5583
+  - rankID: 986
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0031"
+    score: 5571
+  - rankID: 987
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0031"
+    score: 5569
+  - rankID: 988
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0031"
+    score: 5504
+  - rankID: 989
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0031"
+    score: 5489
+  - rankID: 990
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0031"
+    score: 5472
+  - rankID: 991
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0031"
+    score: 5434
+  - rankID: 992
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0031"
+    score: 5348
+  - rankID: 993
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0031"
+    score: 5313
+  - rankID: 994
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0031"
+    score: 5254
+  - rankID: 995
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0031"
+    score: 5240
+  - rankID: 996
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0031"
+    score: 5183
+  - rankID: 997
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0031"
+    score: 5165
+  - rankID: 998
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0031"
+    score: 5016
+  - rankID: 999
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0031"
+    score: 4975
+  - rankID: 1000
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0031"
+    score: 4847
+  - rankID: 1001
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0031"
+    score: 4844
+  - rankID: 1002
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0031"
+    score: 4804
+  - rankID: 1003
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0031"
+    score: 4706
+  - rankID: 1004
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0031"
+    score: 4686
+  - rankID: 1005
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0031"
+    score: 4668
+  - rankID: 1006
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0031"
+    score: 4507
+  - rankID: 1007
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0031"
+    score: 4487
+  - rankID: 1008
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0031"
+    score: 4387
+  - rankID: 1009
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0032"
+    score: 4312
+  - rankID: 1010
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0032"
+    score: 4296
+  - rankID: 1011
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0032"
+    score: 4281
+  - rankID: 1012
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0032"
+    score: 4232
+  - rankID: 1013
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0032"
+    score: 4231
+  - rankID: 1014
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0032"
+    score: 4201
+  - rankID: 1015
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0032"
+    score: 4175
+  - rankID: 1016
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0032"
+    score: 4019
+  - rankID: 1017
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0032"
+    score: 3971
+  - rankID: 1018
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0032"
+    score: 3952
+  - rankID: 1019
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0032"
+    score: 3922
+  - rankID: 1020
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0032"
+    score: 3912
+  - rankID: 1021
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0032"
+    score: 3900
+  - rankID: 1022
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0032"
+    score: 3873
+  - rankID: 1023
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0032"
+    score: 3726
+  - rankID: 1024
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0032"
+    score: 3568
+  - rankID: 1025
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0032"
+    score: 3531
+  - rankID: 1026
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0032"
+    score: 3461
+  - rankID: 1027
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0032"
+    score: 3409
+  - rankID: 1028
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0032"
+    score: 3330
+  - rankID: 1029
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0032"
+    score: 3219
+  - rankID: 1030
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0032"
+    score: 3200
+  - rankID: 1031
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0032"
+    score: 3174
+  - rankID: 1032
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0032"
+    score: 3107
+  - rankID: 1033
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0033"
+    score: 3101
+  - rankID: 1034
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0033"
+    score: 3070
+  - rankID: 1035
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0033"
+    score: 3062
+  - rankID: 1036
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0033"
+    score: 2763
+  - rankID: 1037
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0033"
+    score: 2662
+  - rankID: 1038
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0033"
+    score: 2626
+  - rankID: 1039
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0033"
+    score: 2622
+  - rankID: 1040
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0033"
+    score: 2592
+  - rankID: 1041
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0033"
+    score: 2555
+  - rankID: 1042
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0033"
+    score: 2487
+  - rankID: 1043
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0033"
+    score: 2478
+  - rankID: 1044
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0033"
+    score: 2419
+  - rankID: 1045
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0033"
+    score: 2410
+  - rankID: 1046
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0033"
+    score: 2381
+  - rankID: 1047
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0033"
+    score: 2259
+  - rankID: 1048
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0033"
+    score: 2209
+  - rankID: 1049
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0033"
+    score: 2190
+  - rankID: 1050
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0033"
+    score: 2173
+  - rankID: 1051
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0033"
+    score: 2169
+  - rankID: 1052
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0033"
+    score: 2083
+  - rankID: 1053
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0033"
+    score: 2057
+  - rankID: 1054
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0033"
+    score: 1978
+  - rankID: 1055
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0033"
+    score: 1972
+  - rankID: 1056
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0033"
+    score: 1899
+  - rankID: 1057
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0034"
+    score: 1895
+  - rankID: 1058
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0034"
+    score: 1847
+  - rankID: 1059
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0034"
+    score: 1818
+  - rankID: 1060
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0034"
+    score: 1793
+  - rankID: 1061
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0034"
+    score: 1715
+  - rankID: 1062
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0034"
+    score: 1635
+  - rankID: 1063
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0034"
+    score: 1597
+  - rankID: 1064
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0034"
+    score: 1540
+  - rankID: 1065
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0034"
+    score: 1509
+  - rankID: 1066
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0034"
+    score: 1508
+  - rankID: 1067
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0034"
+    score: 1450
+  - rankID: 1068
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0034"
+    score: 1420
+  - rankID: 1069
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0034"
+    score: 1397
+  - rankID: 1070
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0034"
+    score: 1326
+  - rankID: 1071
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0034"
+    score: 1311
+  - rankID: 1072
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0034"
+    score: 1301
+  - rankID: 1073
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0034"
+    score: 1235
+  - rankID: 1074
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0034"
+    score: 1157
+  - rankID: 1075
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0034"
+    score: 1131
+  - rankID: 1076
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0034"
+    score: 1061
+  - rankID: 1077
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0034"
+    score: 1027
+  - rankID: 1078
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0034"
+    score: 960
+  - rankID: 1079
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0034"
+    score: 926
+  - rankID: 1080
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0034"
+    score: 921
+  - rankID: 1081
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0035"
+    score: 898
+  - rankID: 1082
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0035"
+    score: 840
+  - rankID: 1083
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0035"
+    score: 734
+  - rankID: 1084
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0035"
+    score: 627
+  - rankID: 1085
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0035"
+    score: 593
+  - rankID: 1086
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0035"
+    score: 552
+  - rankID: 1087
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0035"
+    score: 495
+  - rankID: 1088
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0035"
+    score: 494
+  - rankID: 1089
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0035"
+    score: 494
+  - rankID: 1090
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0035"
+    score: 492
+  - rankID: 1091
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0035"
+    score: 475
+  - rankID: 1092
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0035"
+    score: 462
+  - rankID: 1093
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0035"
+    score: 461
+  - rankID: 1094
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0035"
+    score: 439
+  - rankID: 1095
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0035"
+    score: 438
+  - rankID: 1096
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0035"
+    score: 438
+  - rankID: 1097
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0035"
+    score: 436
+  - rankID: 1098
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0035"
+    score: 433
+  - rankID: 1099
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0035"
+    score: 431
+  - rankID: 1100
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0035"
+    score: 428
+  - rankID: 1101
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0035"
+    score: 421
+  - rankID: 1102
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0035"
+    score: 399
+  - rankID: 1103
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0035"
+    score: 399
+  - rankID: 1104
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0035"
+    score: 396
+  - rankID: 1105
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0036"
+    score: 396
+  - rankID: 1106
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0036"
+    score: 389
+  - rankID: 1107
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0036"
+    score: 387
+  - rankID: 1108
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0036"
+    score: 384
+  - rankID: 1109
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0036"
+    score: 383
+  - rankID: 1110
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0036"
+    score: 383
+  - rankID: 1111
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0036"
+    score: 382
+  - rankID: 1112
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0036"
+    score: 382
+  - rankID: 1113
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0036"
+    score: 376
+  - rankID: 1114
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0036"
+    score: 370
+  - rankID: 1115
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0036"
+    score: 368
+  - rankID: 1116
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0036"
+    score: 363
+  - rankID: 1117
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0036"
+    score: 354
+  - rankID: 1118
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0036"
+    score: 347
+  - rankID: 1119
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0036"
+    score: 345
+  - rankID: 1120
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0036"
+    score: 344
+  - rankID: 1121
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0036"
+    score: 341
+  - rankID: 1122
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0036"
+    score: 334
+  - rankID: 1123
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0036"
+    score: 329
+  - rankID: 1124
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0036"
+    score: 322
+  - rankID: 1125
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0036"
+    score: 318
+  - rankID: 1126
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0036"
+    score: 316
+  - rankID: 1127
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0036"
+    score: 312
+  - rankID: 1128
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0036"
+    score: 311
+  - rankID: 1129
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0037"
+    score: 303
+  - rankID: 1130
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0037"
+    score: 303
+  - rankID: 1131
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0037"
+    score: 291
+  - rankID: 1132
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0037"
+    score: 290
+  - rankID: 1133
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0037"
+    score: 290
+  - rankID: 1134
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0037"
+    score: 287
+  - rankID: 1135
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0037"
+    score: 273
+  - rankID: 1136
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0037"
+    score: 267
+  - rankID: 1137
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0037"
+    score: 266
+  - rankID: 1138
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0037"
+    score: 258
+  - rankID: 1139
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0037"
+    score: 257
+  - rankID: 1140
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0037"
+    score: 254
+  - rankID: 1141
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0037"
+    score: 253
+  - rankID: 1142
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0037"
+    score: 251
+  - rankID: 1143
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0037"
+    score: 248
+  - rankID: 1144
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0037"
+    score: 244
+  - rankID: 1145
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0037"
+    score: 243
+  - rankID: 1146
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0037"
+    score: 238
+  - rankID: 1147
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0037"
+    score: 230
+  - rankID: 1148
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0037"
+    score: 227
+  - rankID: 1149
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0037"
+    score: 225
+  - rankID: 1150
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0037"
+    score: 224
+  - rankID: 1151
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0037"
+    score: 222
+  - rankID: 1152
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0037"
+    score: 217
+  - rankID: 1153
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0038"
+    score: 216
+  - rankID: 1154
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0038"
+    score: 215
+  - rankID: 1155
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0038"
+    score: 214
+  - rankID: 1156
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0038"
+    score: 212
+  - rankID: 1157
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0038"
+    score: 209
+  - rankID: 1158
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0038"
+    score: 208
+  - rankID: 1159
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0038"
+    score: 202
+  - rankID: 1160
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0038"
+    score: 200
+  - rankID: 1161
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0038"
+    score: 181
+  - rankID: 1162
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0038"
+    score: 179
+  - rankID: 1163
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0038"
+    score: 169
+  - rankID: 1164
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0038"
+    score: 168
+  - rankID: 1165
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0038"
+    score: 164
+  - rankID: 1166
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0038"
+    score: 162
+  - rankID: 1167
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0038"
+    score: 159
+  - rankID: 1168
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0038"
+    score: 154
+  - rankID: 1169
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0038"
+    score: 147
+  - rankID: 1170
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0038"
+    score: 144
+  - rankID: 1171
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0038"
+    score: 143
+  - rankID: 1172
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0038"
+    score: 135
+  - rankID: 1173
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0038"
+    score: 125
+  - rankID: 1174
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0038"
+    score: 122
+  - rankID: 1175
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0038"
+    score: 119
+  - rankID: 1176
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0038"
+    score: 110
+  - rankID: 1177
+    userName: "\u4e91\u5703\u5c0f\u82bd\u0030\u0034\u0039"
+    score: 105
+  - rankID: 1178
+    userName: "\u5ae9\u82bd\u56e2\u5b50\u0030\u0034\u0039"
+    score: 86
+  - rankID: 1179
+    userName: "\u9752\u82d7\u56ed\u4e01\u0030\u0034\u0039"
+    score: 74
+  - rankID: 1180
+    userName: "\u6668\u96fe\u82b1\u5320\u0030\u0034\u0039"
+    score: 55
+  - rankID: 1181
+    userName: "\u9676\u76c6\u5c0f\u7b51\u0030\u0034\u0039"
+    score: 48
+  - rankID: 1182
+    userName: "\u65b0\u82bd\u6735\u6735\u0030\u0034\u0039"
+    score: 46
+  - rankID: 1183
+    userName: "\u4e91\u7aef\u82b1\u5703\u0030\u0034\u0039"
+    score: 44
+  - rankID: 1184
+    userName: "\u9732\u6c34\u82d7\u82d7\u0030\u0034\u0039"
+    score: 41
+  - rankID: 1185
+    userName: "\u8584\u8377\u5c0f\u5703\u0030\u0034\u0039"
+    score: 37
+  - rankID: 1186
+    userName: "\u6728\u67b6\u56ed\u4e01\u0030\u0034\u0039"
+    score: 36
+  - rankID: 1187
+    userName: "\u9752\u852c\u5b9d\u5b9d\u0030\u0034\u0039"
+    score: 35
+  - rankID: 1188
+    userName: "\u82b1\u76c6\u5c0f\u9e7f\u0030\u0034\u0039"
+    score: 32
+  - rankID: 1189
+    userName: "\u82bd\u82bd\u65c5\u4eba\u0030\u0034\u0039"
+    score: 27
+  - rankID: 1190
+    userName: "\u8568\u53f6\u7cbe\u7075\u0030\u0034\u0039"
+    score: 23
+  - rankID: 1191
+    userName: "\u5c0f\u6ee1\u56ed\u4e3b\u0030\u0034\u0039"
+    score: 23
+  - rankID: 1192
+    userName: "\u4e91\u6735\u82b1\u7ae5\u0030\u0034\u0039"
+    score: 17
+  - rankID: 1193
+    userName: "\u79cd\u690d\u5c0f\u8702\u0030\u0034\u0039"
+    score: 17
+  - rankID: 1194
+    userName: "\u5ae9\u53f6\u557e\u557e\u0030\u0034\u0039"
+    score: 15
+  - rankID: 1195
+    userName: "\u6668\u5149\u65b0\u82d7\u0030\u0034\u0039"
+    score: 13
+  - rankID: 1196
+    userName: "\u9676\u571f\u5c0f\u5320\u0030\u0034\u0039"
+    score: 11
+  - rankID: 1197
+    userName: "\u9752\u85e4\u8513\u8513\u0030\u0034\u0039"
+    score: 8
+  - rankID: 1198
+    userName: "\u82b1\u67b6\u677e\u9f20\u0030\u0034\u0039"
+    score: 7
+  - rankID: 1199
+    userName: "\u82d7\u5703\u6696\u6696\u0030\u0034\u0039"
+    score: 6
+  - rankID: 1200
+    userName: "\u8f7b\u79cd\u5c0f\u67da\u0030\u0034\u0039"
+    score: 1

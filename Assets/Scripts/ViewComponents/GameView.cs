@@ -91,7 +91,7 @@ public class GameView : BaseView
 
         stageProgressTxt.text = currentCollectWares.ToString() + "/" + collectWaresMax.ToString();
         stageProgressBar.rectTransform.sizeDelta = new Vector2(140.0f * (float)currentCollectWares / (float)collectWaresMax, 16.0f);
-        currentLevelTxt.text = "花境 " + GameManager.Instance.currentLevel;
+        currentLevelTxt.text = "晶境 " + GameManager.Instance.currentLevel;
 
         collectStars = 0;
         collectStarTxt.text = collectStars.ToString();

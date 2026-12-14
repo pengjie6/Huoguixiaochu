@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: FoxGames
-  productName: "\u4E50\u634F\u6D88\u9664\u5947\u9047"
+  productName: "\u5F69\u5757\u9010\u5149\u6D88\u788E"
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}

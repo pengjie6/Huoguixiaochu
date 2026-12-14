@@ -1,0 +1,71 @@
+=== 文本组件 -> GO -> 层级链 ===
+### 版本 textcomp 114052249910163161 go 1169375659598565 TextVersion
+   ^ tr=224253374073168418 go=1169375659598565 name=TextVersion ap=('0', '91') src=0
+   ^ tr=224527566974556004 go=1109233680398651 name=Bottom ap=('0', '59') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 评分 textcomp 114094988523412801 go 1196459262747869 Text
+   ^ tr=224488501274700818 go=1196459262747869 name=Text ap=('0.0010033', '7.45') src=0
+   ^ tr=224237442743078877 go=1169825111501956 name=Rating ap=('0', '0.5') src=0
+   ^ tr=224712174192423439 go=1466022955979561 name=Rating ap=('0', '0') src=0
+   ^ tr=224340684319022600 go=1369171260459328 name=Content ap=('0', '-47') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 使用条款 textcomp 114678854870055245 go 1520298697169080 Terms Of Use
+   ^ tr=224005037428834944 go=1520298697169080 name=Terms Of Use ap=('36.5', '43') src=0
+   ^ tr=224527566974556004 go=1109233680398651 name=Bottom ap=('0', '59') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 恢复购买 textcomp 114784675376734168 go 1902984786258581 Text
+   ^ tr=224896746021963658 go=1902984786258581 name=Text ap=('0', '10') src=0
+   ^ tr=224449069083505546 go=1945081878790370 name=Restore ap=('0', '0') src=0
+   ^ tr=224340684319022600 go=1369171260459328 name=Content ap=('0', '-47') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 退出 textcomp 114881083353319830 go 1320325784199217 Text
+   ^ tr=224057002818900202 go=1320325784199217 name=Text ap=('-0', '7') src=0
+   ^ tr=224599232410510271 go=1912318774771955 name=Quit ap=('0', '0') src=0
+   ^ tr=224340684319022600 go=1369171260459328 name=Content ap=('0', '-47') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 联系我们 textcomp 114897894237974470 go 1034959776028822 Text
+   ^ tr=224144552670049471 go=1034959776028822 name=Text ap=('0', '5.8757935') src=0
+   ^ tr=224070060344618199 go=1900058833544343 name=BtnContactUs ap=('0', '0') src=0
+   ^ tr=224340684319022600 go=1369171260459328 name=Content ap=('0', '-47') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 隐私政策 textcomp 114972928071341222 go 1362512043794193 Privacy Policy
+   ^ tr=224259534168548897 go=1362512043794193 name=Privacy Policy ap=('-37.5', '43') src=0
+   ^ tr=224527566974556004 go=1109233680398651 name=Bottom ap=('0', '59') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 看广告领金币 textcomp 612890539667138731 go 497843105849222459 WatchAdsCoinBtn
+   ^ tr=822294346625054497 go=497843105849222459 name=WatchAdsCoinBtn ap=('0', '0') src=0
+   ^ tr=224340684319022600 go=1369171260459328 name=Content ap=('0', '-47') src=0
+   ^ tr=224712689797320611 go=1064468975163174 name=Background ap=('0', '467.60223') src=0
+   ^ tr=224064705634874805 go=1971545416106071 name=Root ap=('0', '0') src=0
+   ^ tr=897201161 go=897201160 name=SettingsDialog ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+### 评分 textcomp 4549180716771580492 go 4517572130293055483 TitleBgText
+   ^ tr=4443786977665601322 go=4517572130293055483 name=TitleBgText ap=('0.5', '15') src=0
+   ^ tr=4443257403943725110 go=4518104450144626463 name=TitleBg ap=('0', '4') src=0
+   ^ tr=4443649839258428334 go=4518157317007547089 name=PopBox1 ap=('0', '49.5') src=0
+   ^ tr=4443783959787483698 go=4518170276704395868 name=RateUsBox ap=('0', '0') src=0
+   ^ tr=974230934 go=974230933 name=RateUsView ap=('0', '0') src=0
+   ^ tr=2107301967 go=2107301963 name=UIManager ap=('0', '0') src=0
+
+=== PrefabInstance 修改记录(m_Modifications)里与设置面板相关的 m_IsActive/名字 ===
