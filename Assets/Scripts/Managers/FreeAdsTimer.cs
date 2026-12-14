@@ -39,7 +39,7 @@ public class FreeAdsTimer : MonoBehaviour
 
     public string LivesText { get { return freeAdsNumber.ToString(); } }
 
-    public string CustomFullLivesText = "花香满溢";
+    public string CustomFullLivesText = "新芽满圃";
 
     public bool SimpleHourFormat = false;
 
