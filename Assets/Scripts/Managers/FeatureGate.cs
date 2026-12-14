@@ -14,11 +14,18 @@ using UnityEngine.UI;
 ///   1. 充值页（首页滑动列表第 0 页的商店）：整页内容隐藏，原地换成「敬请期待」；
 ///   2. 「去广告 / 评分 / 联系我们 / 恢复购买 / 使用条款 / 隐私政策」这些入口：
 ///      点击时只弹一句「敬请期待」，不再触发任何外链或支付。
+///   3. 底部栏「集邮」入口（按钮节点名 stamp）：点击只弹「敬请期待」，集邮册不再打开。
 /// </summary>
 public class FeatureGate : MonoBehaviour
 {
     /// <summary>统一提示文案。</summary>
     public const string ComingSoon = "敬请期待";
+
+    /// <summary>整体关闭的入口按钮名（场景节点精确名字），点击只弹「敬请期待」。</summary>
+    private static readonly HashSet<string> GatedEntryNames = new HashSet<string>
+    {
+        "stamp", // 底部栏「集邮」入口，功能暂未开放
+    };
 
     private const string StorePlaceholderName = "ComingSoonPanel";
 
@@ -195,6 +202,10 @@ public class FeatureGate : MonoBehaviour
 
     private static bool NeedGate(Button button)
     {
+        // 按名字整功能关闭的入口（场景按钮节点名精确匹配）
+        if (GatedEntryNames.Contains(button.gameObject.name))
+            return true;
+
         UnityEvent evt = button.onClick;
         int count = evt.GetPersistentEventCount();
 
