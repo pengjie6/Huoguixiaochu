@@ -400,8 +400,8 @@ def make_packtitle(w, h):
     d.rounded_rectangle([tx + 2, ty + 2, tx + tw - 2, ty + th - 2], radius=th // 3, outline=AMBER + (255,), width=max(2, th // 12))
     d.text((tx + tw / 2, ty + th / 2), "拾 朵", font=font(th * 0.62), fill=DEEP + (255,), anchor="mm", stroke_width=max(1, th // 18), stroke_fill=CREAM + (255,))
     # 暖阳归家 两行
-    t1 = text_sprite("暖阳", int(w * 0.78), int(h * 0.20), HONEY, CREAM, rot=0, pad=0.98)
-    t2 = text_sprite("归家", int(w * 0.78), int(h * 0.20), AMBER, CREAM, rot=0, pad=0.98)
+    t1 = text_sprite("暖阳", int(w * 0.78), int(h * 0.20), DEEP, AMBER, rot=0, pad=0.98)
+    t2 = text_sprite("归家", int(w * 0.78), int(h * 0.20), DEEP, AMBER, rot=0, pad=0.98)
     img.alpha_composite(t1, (int((w - t1.width) / 2), int(h * 0.27)))
     img.alpha_composite(t2, (int((w - t2.width) / 2), int(h * 0.47)))
     draw_mascot(img, w * 0.50, h * 0.80, min(w, h) * 0.15, seed)

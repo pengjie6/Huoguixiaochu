@@ -334,7 +334,7 @@
 [Info][OPS.OBF][OnProcess_Assets] Process component Analyse Unity Animation Methods
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Iterate components in loaded build scene Assets/Scenes/Level.unity.
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 8 Root GameObjects in Scene Assets/Scenes/Level.unity
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 3055 Components in Scene Assets/Scenes/Level.unity
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found 2986 Components in Scene Assets/Scenes/Level.unity
 [Info][OPS.OBF][OnAnalyse_Component_Scenes] Process component Analyse Unity Event Component
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Main Camera of type UnityEngine.Transform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Main Camera of type UnityEngine.Camera
@@ -1283,6 +1283,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Handle of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Handle of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Handle of type UnityEngine.UI.Image
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ComingSoonText of type UnityEngine.RectTransform
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ComingSoonText of type UnityEngine.UI.Text
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ComingSoonText of type UnityEngine.CanvasRenderer
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in ComingSoonText of type UnityEngine.UI.Outline
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Title of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in StampTitle of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in StampTitle of type UnityEngine.CanvasRenderer
@@ -1439,9 +1443,11 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Text
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Outline
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in EnergyNumber of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in EnergyNumber of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in EnergyNumber of type UnityEngine.UI.Text
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in EnergyNumber of type UnityEngine.UI.Outline
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Add of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Add of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Add of type UnityEngine.UI.Image
@@ -1461,6 +1467,7 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.UI.Text
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.UI.Outline
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Add of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Add of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Add of type UnityEngine.UI.Image
@@ -1476,6 +1483,7 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.UI.Text
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in GoldNumber of type UnityEngine.UI.Outline
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in jiliBtn of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in jiliBtn of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in jiliBtn of type UnityEngine.UI.Image
@@ -2933,110 +2941,12 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.UI.Image
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Content of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Content of type UnityEngine.UI.GridLayoutGroup
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Rating of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Rating of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Rating of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Rating of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Rating of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Rating of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found unity event methods in Rating (1):
-  - Rate
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in BtnContactUs of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in BtnContactUs of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in BtnContactUs of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in BtnContactUs of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found unity event methods in BtnContactUs (1):
-  - ContactUs
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Restore of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Restore of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Restore of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Restore of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found unity event methods in Restore (1):
-  - Restore
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line_1 of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line_1 of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line_1 of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line_1 of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line_1 of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Quit of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Quit of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Quit of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Quit of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found unity event methods in Quit (1):
-  - QuitGame
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Text of type UnityEngine.UI.ContentSizeFitter
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in line of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WatchAdsCoinBtn of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WatchAdsCoinBtn of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WatchAdsCoinBtn of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WatchAdsCoinBtn of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WatchAdsCoinBtn of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in WatchAdsCoinBtn of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found unity event methods in WatchAdsCoinBtn (1):
-  - WatchAdsForCoins
-
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Bottom of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TextVersion of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TextVersion of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in TextVersion of type UnityEngine.UI.Text
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in UserId of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in UserId of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Id of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Id of type UnityEngine.CanvasRenderer
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Id of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Privacy Policy of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Privacy Policy of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Privacy Policy of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Privacy Policy of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Privacy Policy of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Privacy Policy of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found unity event methods in Privacy Policy (1):
-  - Policy
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image (1) of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image (1) of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image (1) of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image (1) of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image (1) of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Terms Of Use of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Terms Of Use of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Terms Of Use of type UnityEngine.UI.Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Terms Of Use of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Terms Of Use of type UnityEngine.UI.Shadow
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Terms Of Use of type UnityEngine.UI.Button
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found unity event methods in Terms Of Use (1):
-  - Term
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.RectTransform
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.CanvasRenderer
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.UI.Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.UI.Outline
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in Image of type UnityEngine.UI.Shadow
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in NewRankReward of type UnityEngine.RectTransform
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in NewRankReward of type UnityEngine.CanvasGroup
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Find unity event methods in NewRankReward of type RewardRankView
@@ -4954,6 +4864,14 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Handle (1):
   - UnityEngine.UI.Image
 
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for ComingSoonText
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for ComingSoonText (1):
+  - UnityEngine.UI.Text
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for ComingSoonText
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for ComingSoonText (1):
+  - UnityEngine.UI.Outline
+
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for StampTitle
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for StampTitle (1):
   - UnityEngine.UI.Image
@@ -5182,9 +5100,17 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
   - UnityEngine.UI.Text
 
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for Text
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
+  - UnityEngine.UI.Outline
+
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for EnergyNumber
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for EnergyNumber (1):
   - UnityEngine.UI.Text
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for EnergyNumber
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for EnergyNumber (1):
+  - UnityEngine.UI.Outline
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Add
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Add (1):
@@ -5210,6 +5136,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for GoldNumber (1):
   - UnityEngine.UI.Text
 
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for GoldNumber
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for GoldNumber (1):
+  - UnityEngine.UI.Outline
+
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Add
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Add (1):
   - UnityEngine.UI.Image
@@ -5229,6 +5159,10 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for GoldNumber
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for GoldNumber (1):
   - UnityEngine.UI.Text
+
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for GoldNumber
+[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for GoldNumber (1):
+  - UnityEngine.UI.Outline
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for jiliBtn
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for jiliBtn (1):
@@ -7234,181 +7168,9 @@
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Content (1):
   - UnityEngine.UI.GridLayoutGroup
 
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Rating
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Rating (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Button for Rating
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Rating (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for BtnContactUs
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for BtnContactUs (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Button for BtnContactUs
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for BtnContactUs (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Restore
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Restore (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Button for Restore
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Restore (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for line_1
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for line_1 (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for line_1
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for line_1 (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for line_1
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for line_1 (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Quit
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Quit (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Button for Quit
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Quit (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.ContentSizeFitter for Text
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Text (1):
-  - UnityEngine.UI.ContentSizeFitter
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for line
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for line (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for line
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for line (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for line
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for line (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for WatchAdsCoinBtn
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for WatchAdsCoinBtn (1):
-  - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for WatchAdsCoinBtn
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for WatchAdsCoinBtn (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for WatchAdsCoinBtn
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for WatchAdsCoinBtn (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Button for WatchAdsCoinBtn
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for WatchAdsCoinBtn (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for TextVersion
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for TextVersion (1):
-  - UnityEngine.UI.Text
-
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for Id
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Id (1):
   - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for Privacy Policy
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Privacy Policy (1):
-  - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for Privacy Policy
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Privacy Policy (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Privacy Policy
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Privacy Policy (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Button for Privacy Policy
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Privacy Policy (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Image (1)
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1) (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for Image (1)
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1) (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Image (1)
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1) (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Text for Terms Of Use
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Terms Of Use (1):
-  - UnityEngine.UI.Text
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for Terms Of Use
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Terms Of Use (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Terms Of Use
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Terms Of Use (1):
-  - UnityEngine.UI.Shadow
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Button for Terms Of Use
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Terms Of Use (1):
-  - UnityEngine.UI.Button
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Image for Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1):
-  - UnityEngine.UI.Image
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Outline for Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1):
-  - UnityEngine.UI.Outline
-
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference UnityEngine.UI.Shadow for Image
-[Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for Image (1):
-  - UnityEngine.UI.Shadow
 
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference RewardRankView for NewRankReward
 [Debug][OPS.OBF][OnAnalyse_Component_Scenes] Found mono script reference in serialized properties for NewRankReward (1):
