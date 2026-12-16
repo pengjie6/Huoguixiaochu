@@ -11,16 +11,22 @@ using UnityEngine.UI;
 /// [RuntimeInitializeOnLoadMethod] 在场景加载后自动启动，删除本文件即可完全恢复原状。
 ///
 /// 目前关闭的内容：
-///   1. 充值页（首页滑动列表第 0 页的商店）：整页内容隐藏，原地换成「敬请期待」；
-///   2. 「去广告 / 评分 / 联系我们 / 恢复购买 / 使用条款 / 隐私政策」这些入口：
-///      点击时只弹一句「敬请期待」，不再触发任何外链或支付。
+///   1. 集邮页（首页滑动列表里的集邮册 StampLayer）：整页内容隐藏，原地换成「敬请期待」；
+///   2. 游戏内所有真实付费（充值）入口：
+///      商店页与商店弹窗里的礼包/花币/体力套餐、去广告、恢复购买、通行证，
+///      以及道具弹窗里的美元礼包和「更多花币」，全部隐藏；
+///   3. 「评分 / 联系我们 / 恢复购买 / 使用条款 / 隐私政策」外链入口：点击只弹「敬请期待」。
+///
+/// 商店页保留的免费内容：看广告领芽币（StoreFreeGoldGift）。
+/// 芽币（金币）用途：在游戏内购买道具——提示 / 洗牌 / 冻结，每个 400 芽币，
+/// 也可以看激励视频免费获得道具和芽币。
 /// </summary>
 public class FeatureGate : MonoBehaviour
 {
     /// <summary>统一提示文案。</summary>
     public const string ComingSoon = "敬请期待";
 
-    private const string StorePlaceholderName = "ComingSoonPanel";
+    private const string StampPlaceholderName = "ComingSoonPanel";
 
     private static FeatureGate instance;
 
@@ -72,40 +78,116 @@ public class FeatureGate : MonoBehaviour
 
         yield return null;
 
-        CloseStorePage(gm);
+        CloseStampPage(gm);
+        CloseStoreIAP(gm);
         GateButtons();
     }
 
     // ------------------------------------------------------------------
-    // 一、充值页整页替换成「敬请期待」
+    // 一、集邮页整页替换成「敬请期待」
     // ------------------------------------------------------------------
 
-    private void CloseStorePage(GameManager gm)
+    private void CloseStampPage(GameManager gm)
     {
         if (gm == null || gm.uiManager == null)
             return;
 
-        StoreLayer store = gm.uiManager.storeLayer;
-        if (store == null)
+        StampLayer stamp = gm.uiManager.stampLayer;
+        if (stamp == null)
             return;
 
-        Transform root = store.transform;
+        Transform root = stamp.transform;
 
-        // 商店卡片、礼包列表、去广告按钮都挂在这些子节点下，直接整片关掉。
+        // 集邮册卡片、进度、解锁入口都挂在这些子节点下，直接整片关掉。
         for (int i = root.childCount - 1; i >= 0; i--)
             root.GetChild(i).gameObject.SetActive(false);
 
-        BuildComingSoon(root);
+        BuildComingSoon(root, StampPlaceholderName, "集邮册正在准备中");
     }
 
-    private void BuildComingSoon(Transform parent)
+    // ------------------------------------------------------------------
+    // 二、隐藏商店里的所有真实付费（充值）入口，只保留看广告领芽币
+    // ------------------------------------------------------------------
+
+    private void CloseStoreIAP(GameManager gm)
     {
-        if (parent.Find(StorePlaceholderName) != null)
+        if (gm == null || gm.uiManager == null)
+            return;
+
+        // 首页滑动列表里的商店页
+        StoreLayer store = gm.uiManager.storeLayer;
+        if (store != null)
+        {
+            HideGo(store.giftPackageViewRoot);   // 超值/超级/豪华礼包（美元）
+            HideGo(store.coinPackageViewRoot);   // 花币套餐（美元）
+            HideGo(store.lifePackageViewRoot);   // 无限体力套餐（美元）
+            // 看广告领芽币卡片（StoreFreeGoldGift）保留不动
+        }
+
+        // 局内弹出的商店弹窗（快速补充）
+        StoreView storeView = gm.uiManager.storeView;
+        if (storeView != null)
+        {
+            HideGo(storeView.giftPackageViewRoot);
+            HideGo(storeView.coinPackageViewRoot);
+            HideGo(storeView.lifePackageViewRoot);
+        }
+
+        // 道具弹窗：美元礼包列表 + 「更多花币」（都是真实付费）
+        BuyBoostView buyBoost = gm.uiManager.buyBoostView;
+        if (buyBoost != null)
+        {
+            // 花币购买（GoldButton，400 芽币）和看广告免费领（AdButton）保留
+        }
+
+        // 去广告 / 恢复购买：两个商店里各有一套，全部隐藏（游戏不允许去广告）
+        if (store != null)
+        {
+            HideByName(store.transform, "RemoveAds");
+            HideByName(store.transform, "ResumePurchaseBtn");
+        }
+        if (storeView != null)
+        {
+            HideByName(storeView.transform, "RemoveAds");
+            HideByName(storeView.transform, "ResumePurchaseBtn");
+        }
+        if (buyBoost != null)
+        {
+            HideByName(buyBoost.transform, "CostRoot");
+            HideByName(buyBoost.transform, "GoldRoot");
+        }
+    }
+
+    private static void HideGo(RectTransform root)
+    {
+        if (root != null)
+            root.gameObject.SetActive(false);
+    }
+
+    /// <summary>在层级里按名字递归查找并隐藏所有同名子物体。</summary>
+    private static void HideByName(Transform root, string childName)
+    {
+        if (root == null)
+            return;
+
+        for (int i = 0; i < root.childCount; i++)
+        {
+            Transform child = root.GetChild(i);
+            if (child.name == childName)
+                child.gameObject.SetActive(false);
+            else
+                HideByName(child, childName);
+        }
+    }
+
+    private void BuildComingSoon(Transform parent, string placeholderName, string subtitleText)
+    {
+        if (parent.Find(placeholderName) != null)
             return;
 
         Font font = ResolveFont();
 
-        GameObject panel = new GameObject(StorePlaceholderName, typeof(RectTransform));
+        GameObject panel = new GameObject(placeholderName, typeof(RectTransform));
         RectTransform prt = panel.GetComponent<RectTransform>();
         prt.SetParent(parent, false);
         prt.anchorMin = Vector2.zero;
@@ -119,7 +201,7 @@ public class FeatureGate : MonoBehaviour
             Color.white, new Color(0.80f, 0.33f, 0.42f, 1f), 4f);
 
         // 副标题：深棕字 + 白色描边，浅色花田背景上同样清楚。
-        CreateLabel(prt, "Subtitle", "花礼小铺正在布置中", 36, new Vector2(0f, -40f), font,
+        CreateLabel(prt, "Subtitle", subtitleText, 36, new Vector2(0f, -40f), font,
             new Color(0.36f, 0.22f, 0.20f, 1f), new Color(1f, 0.99f, 0.96f, 1f), 3f);
     }
 
